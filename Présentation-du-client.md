@@ -1,0 +1,1 @@
+Notre client correspond au joueur quelconque désirant connaitre ses performances basées sur son historique de parties. Il peut s'agir de n'importe qui possédant un compte actif (non-banni) sur League of Legends. Celui-ci peut aussi créer sa propre équipe et communiquer avec les différents utilisateurs enregistrés sur le site.
