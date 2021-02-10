@@ -1,4 +1,3 @@
-# User stories
 - [ ] 1. En tant que joueur League of Legends, je souhaite avoir accès à plus d’informations concernant les statistiques de mon profil afin de me connaître les informations non communiquées en jeu.
 - [ ] 2. En tant que joueur de League of Legends, je souhaite créer une équipe afin de pouvoir me regrouper avec mes coéquipiers.
 - [ ] 3. En tant que joueur de League of Legends, je souhaite discuter avec mes coéquipiers de mon équipe afin de pouvoir organiser nos plages horaires pour jouer ensemble.
