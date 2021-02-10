@@ -1,1 +1,1 @@
-Bienvenue sur le Wiki du Projet de développement informatique. Celui-ci est en deux parties : La présentation du projet et les user stories.
+Bienvenue sur le Wiki du Projet de développement informatique III
