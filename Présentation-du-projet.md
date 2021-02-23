@@ -4,4 +4,3 @@ Application Web pour les joueurs de 'League of Legends', permettant de consulter
 
 ### Maquettes
 
-![Azakana](file:///C:/Users/simon/OneDrive%20-%20EPHEC%20asbl/2T/Q2/D%C3%A9veloppement%20Informatique%20III/Projet%20Web/Azakana_Index.png)
