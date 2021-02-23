@@ -1,4 +1,4 @@
-Application Web pour les joueurs de 'League of Legends', permettant de consulter son profil et de créer sa propre équipe ainsi que de communiquer avec ses membres. Le langage de programmation principal sera Python (version 3+), qui emploiera Flask en tant que Framework. Le site web sera en anglais, afin que n'importe qui dans le monde puisse l'utiliser à sa guise.
+Application Web pour les joueurs de 'League of Legends', permettant de consulter son profil pour voir les historiques de partie avec toutes les stats nécessaire pour savoir ce qui a été et n'a pas été. Ensuite, créer sa propre équipe et inviter ses coéquipiers pour ensuite pouvoir planifier des horaires pour l'équipe. Dans l'équipe nous pourrons aussi voir les stats globales de tout les joueurs. 
 
 
 
