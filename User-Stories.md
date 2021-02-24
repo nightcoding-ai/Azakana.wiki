@@ -9,6 +9,6 @@ Dans cette page, il retrouvera au centre de la page un historique des parties co
 En tant que client déconnecté, je souhaite m'inscrire sur le site d'Azakana, pour pouvoir profiter de l'avantage à l'accès de création d'équipe et du managament de celle-ci. 
 
 ## SCENARIO
-Le client arrivé sur la page d'accueil www.Azakana.com/
+Le client arrivé sur la page d'accueil www.Azakana.com/index.html, se co
 
 
