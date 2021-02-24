@@ -4,7 +4,7 @@ Actuellement notre client est un joueur/Coach League of Legends de la Structure 
 ### Utilisateurs
 Les utilisateurs de Azakana peuvent être connectés ou non connectés. Ceux-ci peuvent être des joueurs de league of legends ou non, car ils n'ont pas besoin d'avoir un profil de connexion pour consulter les différents statistiques. Ce sont des personnes qui recherchent des informations que le jeu ne fournit pas directement.
 
-Types d'utilisateurs:
+Types d'utilisateurs :
 
 - Utilisateur connecté
 - Utilisateur non connecté
