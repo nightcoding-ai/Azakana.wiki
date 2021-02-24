@@ -6,3 +6,4 @@ Dans l'équipe nous pourrons également voir les stats globales de tous les joue
 Le site disposera d'un volet de navigation sur la gauche avec différents onglets utiles aux visiteurs/utilisateurs connectés.
 
 ### Maquettes
+file:///C:/Users/Christopher/OneDrive%20-%20EPHEC%20asbl/Azakana_Index.png![index](https://ephec-my.sharepoint.com/:i:/g/personal/he201848_students_ephec_be/EVo93qkFGXhMtSB-bfjFPMkBnt05GCgugKkP0El_Imt36g?e=AaTEnD)
