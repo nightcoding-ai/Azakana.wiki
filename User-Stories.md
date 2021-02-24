@@ -6,6 +6,9 @@ Le client se dirige sur la page principale d'accueil à l'adresse : www.Azakana.
 Dans cette page, il retrouvera au centre de la page un historique des parties colorées(vert pour les victoires, rouge pour les défaites), avec les noms de joueurs de chaque parties, les champions qu'ils ont joué, leur KDA, les objets achetés durant la partie. A la droite le client, pourra cliquer sur les onglets des saisons différentes, chacune sera composée de tous les données relatives à la saison. Le client pourra avoir accès via un affichage sur la droite des 3 personnages les plus joués du compte recherché. De plus en haut le nom, le niveau du compte ainsi que son rang et le nombre de partie avec le pourcentage de victoire sera affichée, à cet endroit, le client ne pourra pas cliquer dessus. Le client clique sur l'une des parties de l'historique pour la développer, il verra des informations complémentaires.
 
 ### User Story 2
-En tant que client déconnecté, je souhaite m'inscrire sur le site d'Azakana, pour pouvoir profiter de l'avantage à l'accès de création d'équipe
+En tant que client déconnecté, je souhaite m'inscrire sur le site d'Azakana, pour pouvoir profiter de l'avantage à l'accès de création d'équipe et du managament de celle-ci. 
+
+## SCENARIO
+Le client arrivé sur la page d'accueil www.Azakana.com/
 
 
