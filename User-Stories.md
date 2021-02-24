@@ -18,10 +18,35 @@ En tant que client inscrit sur le site, Je souhaite pouvoir me connecter.
 Le client qui s'est inscrit auparavant, se connecte via l'onglet "se connecter", il est redirigé vers la page www.Azakana.com/connexion. Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel des deux est mauvais pour assurer une sécurité plus avancée), un message d'erreur apparaît : "Wrong username or password". Le client arrive à se connecter et est redirigé à la page wwww.Azakana.com/index/connected.
 
 ### User Story 4
-En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres clients inscrits sur le MEME SITE. 
+En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres clients inscrits sur le MEME SITE. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
 ## SCENARIO
-Le client connecté auparavant, se trouvant à la page wwww.Azakana.com/index/connected, clique sur le premier onglet dans le menu de gauche, et il est alors redirigé vers la page www.Azakana/tmManagement. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers www.Azakana/tmManagement/nwTeam. Il écrit dans la barre de recherche pour trouver un utilisateur
+Le client connecté auparavant, se trouvant à la page wwww.Azakana.com/index/connected, clique sur le premier onglet dans le menu de gauche, et il est alors redirigé vers la page www.Azakana/tmManagement. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers www.Azakana/tmManagement/nwTeam. Le client créée le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message s'affiche "Name already used". Quand le client  a passé cette étape. La page se rafraichi, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validé quand les 4 invités ont rejoint la dite équipe.
+
+### User story 5
+En tant que client et fondateur d'une nouvelle équipe je souhaite pouvoir plannifier via l'onglet "Team Management", des rendez-vous avec tous les joueurs.
+
+## SCENARIO
+Le client après avoir crée, via un calendrier, il peut choisir le JOUR et l'HEURE, et mettre une brève description de ce rendez-vous planifier.
+Peut aussi voir à côté de son calendrier le nom et l'icône des différents membres  de l'équipe.
+
+#### User Story 6
+En tant que client je souhaite pouvoir lire le dernière PATCH mis en jeu dans le jeu League Of Legends.
+
+## SCENARIO
+Le client clique sur l'onglet "Patch notes" , il est redirigé vers le site officiel de League of Legends, dans la partie Patch Notes, dans la langue Anglais.
+
+### User Story 7 
+En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de League of Legends disponibles, ainsi que le pourcentage de victoire de chacun d'entre eux.
+
+## SCENARIO
+Le client clique sur l'onglet "Champions", il est redirigé sur la page www.Azakana.com/champs. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
+
+### User Story 8
+En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu League of Legends.
+
+##SCENARIO
+Le client clique sur l'onglet "E-sport", il est redirigé sur le site officiel de League of Legends, dans la partie E-sport, dans la langue Anglais.
 
 
 
