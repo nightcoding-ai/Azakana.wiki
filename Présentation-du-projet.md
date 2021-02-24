@@ -15,4 +15,4 @@ La page patch notes servira à rediriger vers la dernière mise à jour du jeu o
 La page E-sport concernera l'actualité de l'e-sport de league of legends qui est très populaire. On y retrouvera des liens twitchs, des plannings avec les prochains matchs.
 
 ### Maquettes
-![index](https://ephec-my.sharepoint.com/:i:/g/personal/he201848_students_ephec_be/EVo93qkFGXhMtSB-bfjFPMkBnt05GCgugKkP0El_Imt36g?e=AaTEnD)
+![recherche](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_img/Azakana-SearchSummoner.png)
