@@ -1,8 +1,16 @@
 ### Technologies choisies
 Langage : Python
-Web develeoppement : Django
-Database : MySQL
+
+
+Web development : Django
+
+
+
 
 ## Justifications
 Langage : 
 
+
+
+
+Web development :
