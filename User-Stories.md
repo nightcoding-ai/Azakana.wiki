@@ -1,19 +1,8 @@
-- [ ] 1. En tant que joueur League of Legends non connecté/connecté, je souhaite avoir accès à plus d’informations concernant les statistiques de mon profil afin de me connaître les informations non communiquées en jeu.
+### User Story 1
+En tant que client, joueur ou non joueur du jeu League of legends, je souhaite retrouver des informations PRECISES sur un compte UNIQUE dans une région UNIQUE parmis celles des serveurs de League of legends (Europe de l'Ouest, Europe de l'Est, Amérique de l'Ouest, Amérique de l'Est, Amérique  latine 1, Amérique latine 2, Japon, Russie, Oceanie, Turquie). Les informations recherchées sont le niveau du compte recherché, l'icône du compte recherché, le pourcentage de victoire, le nombre de parties totale, la description détaillée des 20 dernières parties, Les top 3 des personnages les plus joués(nombre de parties jouées avec le personnage ainsi que le KDA(Kills, Death, Assist)). Aussi pouvoir accéder aux informations relatives à tous les champions joués dans toutes les saisons depuis la création du système de classement de League of Legends(2010).
 
-Description : Le jeu possède un historique de partie mais il n'est que très peu fournit en informations. Notre application va permettre à un joueur de savoir la totalité des informations concernant une partie sur un profil désigné ou le sien.
-
-Scénario : Un joueur vient de finir ses parties de classements et il souhaiterait avoir plus d'informations sur son champion préféré. Il pourra donc sur Azakana consulter son ratio via son profil de manière claire et précise.
-- [ ] 2. En tant que joueur de League of Legends non connecté/connecté, je souhaite avoir toutes les informations précises concernant mes parties précédentes afin de pouvoir connaître les statistiques des autres joueurs.
-
-Description : Le jeu fonctionne sous forme de saison, les joueurs montent en grades via un MMR (c'est un nombre de points qui désigne ton grade dans un jeu). Sur Azakana un joueur pourra consulter ses grades qu'il a eu lors des précédentes saisons ou celle d'un profil désigné.
-
-Scénario : Une personne a arrêté de jouer au jeu pendant plusieurs années, il a complétement oublié ses grades qu'il atteint. Il va pouvoir donc en étant non connecté visiter son profil et avoir accès à ses saisons précédentes.
-- [ ] 3. En tant que joueur de League of Legends non connecté/connecté, je souhaite connaître mon ratio de victoire/défaite afin de pouvoir améliorer mes performances.
-- [ ] 4. En tant que joueur de League of Legends non connecté, je souhaite avoir un compte sur le site afin de conserver mes données (équipe(s) créée(s), messages de groupe).
-- [ ] 5. En tant que joueur de League of Legends connecté, je souhaite lier mon compte League of Legends à mon profil sur le site Azakana afin de prouver mon identité lors de la création d'équipe.
-- [ ] 6. En tant que joueur de League of Legends connecté sans équipe, je souhaite créer une équipe afin de pouvoir me regrouper avec mes coéquipiers.
-- [ ] 7. En tant que chef de mon équipe League of Legends connecté ayant une équipe, je souhaite invite mes coéquipiers dans mon équipe.
-- [ ] 8. En tant que joueur de League of Legends connecté  ayant une équipe, je souhaite discuter avec mes coéquipiers de mon équipe afin de pouvoir organiser nos plages horaires pour jouer ensemble.
-
+## SCENARIO:
+Le client se dirige sur la page principale d'accueil à l'adresse : www.Azakana.com/index.html, Via un choix de bouton pour choisir la bonne région du compte(car le pseudonyme du compte de jeu est seulement UNIQUE par REGION, deux comptes joueurs peuvent avoir le même pseudonyme si ils sont dans des régions distinctes), dans la barre de recherche, il inscrit le pseudonyme du compte à rechercher(si le pseudo est mauvais ou contient une erreur de frappe, il peut: renvoyer vers un profil qui existe avec cette erreur de frappe ou redigérer vers la page : www.Azakana.com/error). Dans le cas où tout s'est bien passé, le client accède à la page relative au compte recherché : www.Azakana.com/nom_joueur/id_joueur/api_key. 
+Dans cette page, il retrouvera au centre de la page un historique des parties colorées(vert pour les victoires, rouge pour les défaites
 
 
