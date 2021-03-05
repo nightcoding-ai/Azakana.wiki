@@ -39,41 +39,44 @@ Il devra indiquer un nom de compte (respectant certaines restrictions), un mot d
 
 ***
 
-## _User story 3_
+## _User story 3 : connexion_
 En tant que client inscrit sur le site, Je souhaite pouvoir me connecter.
 
 <details>
 
 ### SCENARIO
-Le client qui s'est inscrit auparavant, se connecte via l'onglet "se connecter", il est redirigé vers la page www.Azakana.com/connexion. Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel des deux est mauvais pour assurer une sécurité plus avancée), un message d'erreur apparaît : "Wrong username or password". Le client arrive à se connecter et est redirigé à la page www.Azakana.com/index/connected.
+Le client qui s'est inscrit auparavant, se connecte via l'onglet "connexion", il est redirigé vers la page www.Azakana.com/connexion. 
+![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_img/Azakana.png)
+Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel des deux est mauvais pour assurer une sécurité plus avancée), un message d'erreur apparaît : "Wrong username or password". Le client arrive à se connecter et est redirigé à la page www.Azakana.com/index/connected.
 </details>
 
 ***
 
-## _User Story 4_
-En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres clients inscrits sur le MEME SITE. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
+## _User Story 4 : création d'équipe_
+En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
 <details>
 
 ### SCENARIO
-Le client connecté auparavant, se trouvant à la page www.Azakana.com/index/connected, clique sur le premier onglet dans le menu de gauche, et il est alors redirigé vers la page www.Azakana/tmManagement. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers www.Azakana/tmManagement/nwTeam. Le client créée le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message s'affiche "Name already used". Quand le client  a passé cette étape. La page se rafraichi, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validé quand les 4 invités ont rejoint la dite équipe.
+Le client connecté auparavant, se trouvant à la page www.Azakana.com/index/connected, clique sur le premier onglet dans le menu de gauche, et il est alors redirigé vers la page www.Azakana/tmManagement. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers www.Azakana/tmManagement/nwTeam.  
+Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.
 </details>
 
 ***
 
-## _User story 5_
+## _User story 5 : planning d'équipe_
 En tant que client et fondateur d'une nouvelle équipe je souhaite pouvoir plannifier via l'onglet "Team Management", des rendez-vous avec tous les joueurs.
 
 <details>
 
 ### SCENARIO
-Le client après avoir crée, via un calendrier, il peut choisir le JOUR et l'HEURE, et mettre une brève description de ce rendez-vous planifier.
+Le client après avoir crée, via un calendrier, il peut choisir le JOUR et l'HEURE, et mettre une brève description de ce rendez-vous planifié.  
 Peut aussi voir à côté de son calendrier le nom et l'icône des différents membres  de l'équipe.
 </details>
 
 ***
 
-## _User Story 6_
+## _User Story 6 : accéder aux notes de patch officielles_
 En tant que client je souhaite pouvoir lire le dernière PATCH mis en jeu dans le jeu League Of Legends.
 
 <details>
@@ -84,7 +87,7 @@ Le client clique sur l'onglet "Patch notes" , il est redirigé vers le site offi
 
 ***
 
-## _User Story 7_
+## _User Story 7 : taux de victoire par champion_
 En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de League of Legends disponibles, ainsi que le pourcentage de victoire de chacun d'entre eux.
 
 <details>
@@ -95,7 +98,7 @@ Le client clique sur l'onglet "Champions", il est redirigé sur la page www.Azak
 
 ***
 
-## _User Story 8_
+## _User Story 8 : accéder à la plateforme de diffusion de flux officielle_
 En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu League of Legends.
 
 <details>
