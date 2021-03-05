@@ -58,7 +58,7 @@ En tant que client connecté, je souhaite pouvoir accéder à l'option "team man
 <details>
 
 ### SCENARIO
-Le client connecté auparavant, se trouvant à la page www.Azakana.com/index/connected, clique sur le premier onglet dans le menu de gauche, et il est alors redirigé vers la page www.Azakana/tmManagement. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers www.Azakana/tmManagement/nwTeam.  
+Le client connecté auparavant, se trouvant à la page _www.Azakana.com/index/connected_, clique sur le premier onglet dans le menu de gauche, et il est alors redirigé vers la page _www.Azakana/tmManagement_. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers _www.Azakana/tmManagement/nwTeam_.  
 Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.
 </details>
 
@@ -93,7 +93,7 @@ En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de Leag
 <details>
 
 ### SCENARIO
-Le client clique sur l'onglet "Champions", il est redirigé sur la page www.Azakana.com/champs. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
+Le client clique sur l'onglet "Champions", il est redirigé sur la page _www.Azakana.com/champs_. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
 </details>
 
 ***
