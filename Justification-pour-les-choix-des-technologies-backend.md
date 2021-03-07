@@ -1,9 +1,11 @@
-# Technologies choisies
-Langage : Python
+## Technologies choisies :
+Langage : Python  
 Web development : Django
 
 ## Justifications
-Langage : 
+Langage :  
+Nous avons opté pour Python en tant que langage de programmation car l'équipe est plus familière avec celui-ci qu'avec JavaScript. La simplicité de lecture et d'écriture du langage nous a intéressé ainsi que son framework : Django.  
+
 
 Web development :  
 Django est un framework ayant fait ses preuves depuis sa création en 2005. Pourquoi l'avoir choisi plutôt que Flask ? Pour diverses raisons :  
