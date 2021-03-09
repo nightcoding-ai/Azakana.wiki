@@ -7,3 +7,4 @@ Le premier argument est que étant donné que SQLite est libre et gratuit, on pe
 
 Pourquoi SQLite plutôt que MySQL ?
 
+
