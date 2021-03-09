@@ -2,7 +2,7 @@
 Actuellement notre client est un joueur/Coach League of Legends de la Structure SmartFox Gaming. Nous aurons plusieurs entrevues avec lui pour améliorer le projet et aller dans la bonne direction.
 
 ### Interaction avec le client
-> ####  -22/02/2021: présentation du projet avec le client. Celui-ci à adhéré au projet.
+> ####  -22/02/2021: présentation du projet avec le client. Celui-ci à adhère au projet.
 > ####  -02/03/2021: présentation des maquettes au client. Il a trouver que les maquettes collaient avec le thème du site. Maintenant à voir le rendu final pour voir si il y a des changements à faire.
 
 ### Utilisateurs
