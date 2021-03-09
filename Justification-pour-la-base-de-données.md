@@ -1,5 +1,5 @@
 ### Base de données choisie
-MySQL
+SQLite
 
 
 ## Justification
