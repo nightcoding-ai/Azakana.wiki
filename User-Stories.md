@@ -15,11 +15,11 @@ Aussi pouvoir accéder aux informations relatives à tous les champions joués d
 ### SCENARIO
 Le client arrive sur la page d'accueil à l'adresse : _www.Azakana.com/index_. Celle-ci se présente sous cette forme :  
 
-![index](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_img/Azakana_Index.png)
+![index](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana_Index.png)
 Dans la barre de recherche, il inscrit le pseudonyme du compte à rechercher (si le pseudo n'existe pas, une erreur sera affichée). Dans le cas où tout s'est bien passé, le client accède à la page relative au compte recherché : _www.Azakana.com/nom_joueur/id_joueur/api_key_.  
 Sur cette page, il retrouvera au centre un historique des parties coloré (vert pour les victoires, rouge pour les défaites), avec les noms de joueurs de chaque partie, les champions qu'ils ont joués, leur KDA, les objets achetés durant la partie.  
 Exemple :  
-![search](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_img/Azakana-SearchSummoner.png)
+![search](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana-SearchSummoner.png)
 A droite un volet de navigation avec le choix des différentes saisons, chacune sera composée de toutes les données relatives à la saison. Le client pourra avoir accès via un affichage sur la droite des 3 personnages les plus joués du compte recherché. Le nom, le niveau du compte ainsi que son rang et le nombre de partie avec le pourcentage de victoire seront affichés au-dessus de l'historique. Ce dernier (l'historique) sera cliquable afin de développer les informations qui y sont liées.
 </details>
 
@@ -33,7 +33,7 @@ En tant que client , je souhaite m'inscrire sur le site d'Azakana, pour pouvoir 
 ### SCENARIO
 Le client arrivé sur la page d'accueil _www.Azakana.com/index_ clique sur le lien en haut à droite "s'inscrire". Quand le visiteur a cliqué sur ledit lien, il est redirigé vers la page _www.Azakana.com/inscription_.  
 Maquette :  
-![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_img/Azakana.png)
+![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana.png)
 Il devra indiquer un nom de compte (respectant certaines restrictions), un mot de passe à vérifier en le tapant une seconde fois et une adresse e-mail pour valider l'inscription. Après s'être inscrit le client est redirigé vers la page d'accueil des utilisateurs connectés, à l'adresse www.Azakana.com/index/connected.
 </details>
 
@@ -46,7 +46,7 @@ En tant que client inscrit sur le site, Je souhaite pouvoir me connecter.
 
 ### SCENARIO
 Le client qui s'est inscrit auparavant, se connecte via l'onglet "connexion", il est redirigé vers la page www.Azakana.com/connexion. 
-![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_img/Azakana.png)
+![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana.png)
 Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel des deux est mauvais pour assurer une sécurité plus avancée), un message d'erreur apparaît : "Wrong username or password". Le client arrive à se connecter et est redirigé à la page www.Azakana.com/index/connected.
 </details>
 
