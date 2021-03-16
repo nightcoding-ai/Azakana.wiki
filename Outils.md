@@ -1,1 +1,2 @@
 Les membres du groupe utilisent GitHub Desktop. C'est un logiciel facile d'utilisation avec une interface graphique qui permet de ne pas chipoter avec des lignes de commandes comme pourraient proposer Git. Nous l'avons choisi car nous l'utilisons depuis maintenant quelques années et sa facilité d'utilisation est très apprécié par les membres du groupe.  
+![git](https://github.com/nightcoding-ai/Azakana/blob/main/images/git.png)
