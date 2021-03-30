@@ -65,13 +65,48 @@ Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom
 ***
 
 ## _User story 5 : planning d'équipe_
-En tant que client et fondateur d'une nouvelle équipe je souhaite pouvoir plannifier via l'onglet "Team Management", des rendez-vous avec tous les joueurs.
+En tant que client et fondateur d'une nouvelle équipe je souhaite pouvoir planifier via l'onglet "Team Management", des rendez-vous avec tous les joueurs.
 
 <details>
 
 ### SCENARIO
-Le client après avoir crée, via un calendrier, il peut choisir le JOUR et l'HEURE, et mettre une brève description de ce rendez-vous planifié.  
-Peut aussi voir à côté de son calendrier le nom et l'icône des différents membres  de l'équipe.
+Un utilisateur connecté étant membre d'une équipe doit pouvoir écrire dans un calendrier/agenda les jours où il y a entrainement. Cette fonctionnalité doit être utilisable par tous les membres mais le créateur de l'équipe peut choisir de retirer les droits d'accès en écriture aux membres.  
+La planification sur un outil commun facilite la communication du groupe et permet de prévoir du temps libre.
+
+### Pré-requis:  
+- Avant de pouvoir faire un planning d'équipe, il faut que la création d'équipe soit implémentée et fonctionnelle.
+- Se renseigner sur  l'ajout de calendrier/agenda dans une page web (comment faire)
+- Un lien/onglet (à définir lors de la création d'équipe) doit pouvoir rediriger sur cette US  
+
+Comment atteindre le planificateur ?  
+Il faut être connecté et appartenir à une équipe (peu importe sa taille) et aller dans l'onglet Team management dans la navbar. Une fois dedans, l'équipe s'affiche avec les membres et leurs informations et un onglet/box/lien (sera déterminé avec la US4) doit amener sur cette page.
+
+### Tâches:
+Le calendrier amène vers une page qui lui est destiné, il est disposé comme tel :  
+- une semaine est affichée (pas un mois ou un jour détaillé)
+- les jours sont sous forme de colonne (Lundi, Mardi...Dimanche)
+- chaque jour commence à minuit et se termine à 23:59
+- les colonnes sont divisées en bloc de 2h (=12 blocs de 2h)
+- on peut écrire dans les blocs (taille responsive en fonction de la longueur du texte)
+- les blocs peuvent être remplis avec une palette de couleur
+- un bouton "réinitialiser" (en blanc) doit pouvoir remettre à zéro tous les blocs
+- afficher message de vérification avant la réinitialisation
+- un bouton "sauvegarder" (en vert) qui valide le calendrier avec ses informations
+- lorsqu'on sauvegarde, on doit être redirigé vers la page d'accueil de l'équipe avec une notification de validation
+
+Le calendrier doit être lié à l'équipe -> on effectue une requête avec le nom de l'équipe avant de l'afficher pour voir s'il ne contient pas des données précédentes.  
+### Arborescence dans le projet
+Cette fonctionnalité sera créée dans le dossier ```Azakana/gui/src/components/pages``` sous le nom "planning.js" et emploiera du react.  
+Si nécessaire, créer une feuille css dans le même répertoire en tant que "planning.css".
+
+### Critères d'acceptation
+Pour que la User Story soit validée, il faut que:
+- le calendrier soit utilisable par plusieurs personnes
+- pouvoir stocker les infos des blocs dans la database
+- avoir un affichage commun avec tous les membres de l'équipe
+- effectuer une requête api lorsqu'on accède au planning pour récupérer les données présentes
+- les boutons soient fonctionnelles
+
 </details>
 
 ***
