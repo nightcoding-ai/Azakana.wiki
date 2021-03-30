@@ -1,0 +1,1 @@
+Le groupe fonctionne par réunion hebdomadaire dans lesquels ont partage les tâches entre nous. Ensuite pendant cette réunion on prépare le coaching qui arrive. Et suite à la réunion chacun travail à son aise sur sa tache durant la semaine.
