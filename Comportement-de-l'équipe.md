@@ -1,0 +1,3 @@
+Actuellement dans l'équipe nous avons eux plusieurs souci au niveau de la gestion du temps. Pour des problèmes personnel, activité comme le hackaton et d'autres. Mais nous avons une cohésion d'équipe qui est plutôt correct ce qui nous permet de garder pied sur le projet. Actuellement nous avons accumulé pas mal de retard due aux problèmes cité avant.
+
+Aux niveaux des changements, il faudrait libérer plus de temps pour le projet et bien travailler pendant la période de pâque pour rattraper le retard cumulé pour le moment.
