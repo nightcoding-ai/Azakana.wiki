@@ -82,8 +82,14 @@ En tant que client je souhaite pouvoir lire le dernière PATCH mis en jeu dans l
 <details>
 
 ### SCENARIO
-Le client clique sur l'onglet "Patch notes" , il est redirigé vers le site officiel de League of Legends, dans la partie Patch Notes, dans la langue Anglais.
-</details>
+Le client clique sur l'onglet "Patch notes" , Il apparait sur une page ou il pourra ouvrir les différents patch qui ont été mis sur league of legend cela.</details>
+Acceptation: La us est validé si le client arrive sur une page et qu'il puisse accéder aux information que chacun des différents patch.
+Prérequis: Il faut que l'api de riot et django puisse communiquer ensemble.
+Lien d'accès: www.Azakana/patch
+Input: il n'y a aucun champs à remplir, les textes afficher sur la page seront les informations traité par l'api et mis en page grâce à react.
+API: L'api sera django qui va envoyer les données récupérer sur riot vers react.
+Réussite: Il se passe rien de spécial juste l'utilisateur pourra voir les différents patch
+Erreur: Afficher un message d'erreur 
 
 ***
 
