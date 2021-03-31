@@ -60,12 +60,21 @@ En tant que client connecté, je souhaite pouvoir accéder à l'option "team man
 ### SCENARIO
 Le client connecté auparavant, se trouvant à la page _www.Azakana.com/index/connected_, clique sur le premier onglet dans le menu, et il est alors redirigé vers la page _www.Azakana/tmManagement_. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers _www.Azakana/tmManagement/nwTeam_.  
 Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.  
+
 ### Tâches 
 - Le client doit savoir créer un nom d'équipe via un champs texte.
 - Si le nom de son équipe est déjà utilisé il faudra affiché un message d'erreur "Name already used".
 - Une fois que l'équipe est créer il pourra ajouter des utilisateurs via une barre de recherche, ce sont les pseudos dans le jeu qui seront la lien pour ajouter un joueur. 
 - En cas d'utilisateur introuvable, aucun message d'erreur s'affiche, il faut simplement que l'utilisateur entre un pseudo existant.
 - Si un utilisateur est invité dans une équipe il devra créer un compte lié à son compte league of legends, il recevra une notification qu'il est invité.
+
+### Où puis-je créer mon équipe?
+Le mode création d'équipe sera disponible via le nom "Equipe" dans la barre de menu de la page, l'utilisateur sera redirigé vers une page avec les différentes fonctionnalités cités dans la section tâchés.  
+
+###Arborescence de fichier
+Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pour la mise en forme ainsi que du css. Cela se trouvera dans le dossier "Azakana/gui/src/components/pages".  
+
+###Critères d'acceptation
 </details>
 
 ***
