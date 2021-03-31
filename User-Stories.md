@@ -72,10 +72,10 @@ Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom
 ### Où puis-je créer mon équipe?
 Le mode création d'équipe sera disponible via le nom "Equipe" dans la barre de menu de la page, l'utilisateur sera redirigé vers une page avec les différentes fonctionnalités cités dans la section tâchés.  
 
-###Arborescence de fichier
+### Arborescence de fichier
 Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pour la mise en forme ainsi que du css. Cela se trouvera dans le dossier "Azakana/gui/src/components/pages".  
 
-###Critères d'acceptation
+### Critères d'acceptation
 - La totalité des fonctionnalités citées doivent être fonctionnel entièrement.
 - La partie visuel doit respecter les codes couleurs de la page Home.
 - Le code est bien en react/css.
