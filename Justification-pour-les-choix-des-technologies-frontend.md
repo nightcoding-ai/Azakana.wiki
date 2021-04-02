@@ -7,3 +7,5 @@ React est facilement modulable, testable. Ces avantages permettent à cette libr
 L’avantage de la programmation web par composants c’est le SPA. C’est à dire single page app. C’est un concept qui permets de charger une page web une seule fois et ne plus jamais avoir a actualiser. Allez sur le site de facebook, c’est ce système qu’ils utilisent.
 
 L'inconvénient de react est sa faible documentation dû à son développement très rapide, il faut souvent se fier à des tutoriels ou des guides pour débutant pour savoir l'utiliser correctement.
+
+D'un point de vue technique React est capable de faire tout ce dont nous avons besoin pour le projet, ainsi que les autres langages.  
