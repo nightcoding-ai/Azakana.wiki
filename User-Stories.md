@@ -78,7 +78,7 @@ Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pou
 ### Critères d'acceptation
 - La totalité des fonctionnalités citées doivent être fonctionnel entièrement.
 - La partie visuel doit respecter les codes couleurs de la page Home.
-- Le code est bien en react/css.
+- Le code est bien fait avec les mêmes langages.
 </details>
 
 ***
