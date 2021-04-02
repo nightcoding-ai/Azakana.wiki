@@ -1,8 +1,5 @@
 ## Technologies choisies 
 
-### Bootstrap
-Pour le frontend nous avons choisi de partir sur css/bootstrap car c'est une technologie assez simple d'utilisation pour mettre en style nos différents pages web. De plus implémenter bootstrap avec django est très facile. Pour finir django nous permet de gérer nos liens css comme on le souhaite via son arborescence.
-
 ### React 
 React est facilement modulable, testable. Ces avantages permettent à cette libraire d'avoir une rapidité au niveau du débogage. React JS est une librairie développée par l’équipe de facebook. Elle se base sur le principe de la programmation par composants. C’est à dire le fait de développer un site web par le biais de composants interchangeables et combinables. Un exemple classique de composants serait : Un header, Un footer , une navbar.
 
