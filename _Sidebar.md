@@ -4,7 +4,7 @@
 * [R2 : User stories](https://github.com/nightcoding-ai/Azakana/wiki/User-Stories)
 * [R3 : Justification choix back end](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-les-choix-des-technologies-backend)
 * [R4 : Justification choix front end](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-les-choix-des-technologies-frontend)
-* R5 : Présentation architecture, fonctionnement du site et techniques de déploiement
+* [R5 : Présentation architecture, fonctionnement du site et techniques de déploiement](https://github.com/nightcoding-ai/Azakana/wiki/Architecture-et-fonctionnement-du-site)
 * R6 : Diagramme de classe
 * [R7 : Justification choix db](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-la-base-de-donn%C3%A9es)
 * R8 : Diagramme db
