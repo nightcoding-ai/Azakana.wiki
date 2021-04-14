@@ -10,7 +10,7 @@
 * R8 : Diagramme db
 * R9 : Documentation API Rest
 * R10 : Manuel d'installation (=! utilisation)
-* [R11 : Tous les liens du projet (site, trello, clockify, ...)](https://github.com/nightcoding-ai/Azakana/wiki/Liens)
+* [R11 : Tous les liens du projet (site, trello, clockify, ...)](https://github.com/nightcoding-ai/Azakana/wiki/Liens-des-outils-du-projet)
 * [R12 : Explication de l'utilisation git et GitHub : interactions, workflow, outils utilisés](https://github.com/nightcoding-ai/Azakana/wiki/Utilisation-git-et-GitHub)
 * R13 : Présentation tests unitaires, d'intégration, end to end
 * R14 : Présentation aspects sécurité, avec petite analyse sécurité
