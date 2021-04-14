@@ -1,22 +1,22 @@
 ### Rapport du projet
 * R0 : lien vers l'application et vidéo de présentation
-* R1 : Description du projet
-* R2 : User stories
-* R3 : Justification choix back end
-* R4 : Justification choix front end
+* [R1 : Description du projet](https://github.com/nightcoding-ai/Azakana/wiki/Pr%C3%A9sentation-du-projet)
+* [R2 : User stories](https://github.com/nightcoding-ai/Azakana/wiki/User-Stories)
+* [R3 : Justification choix back end](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-les-choix-des-technologies-backend)
+* [R4 : Justification choix front end](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-les-choix-des-technologies-frontend)
 * R5 : Présentation architecture, fonctionnement du site et techniques de déploiement
 * R6 : Diagramme de classe
-* R7 : Justification choix db
+* [R7 : Justification choix db](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-la-base-de-donn%C3%A9es)
 * R8 : Diagramme db
 * R9 : Documentation API Rest
 * R10 : Manuel d'installation (=! utilisation)
-* R11 : Tous les liens du projet (site, trello, clockify, ...)
-* R12 : Explication de l'utilisation git et GitHub : interactions, workflow, outils utilisés
+* [R11 : Tous les liens du projet (site, trello, clockify, ...)](https://github.com/nightcoding-ai/Azakana/wiki/Liens)
+* [R12 : Explication de l'utilisation git et GitHub : interactions, workflow, outils utilisés](https://github.com/nightcoding-ai/Azakana/wiki/Utilisation-git-et-GitHub)
 * R13 : Présentation tests unitaires, d'intégration, end to end
 * R14 : Présentation aspects sécurité, avec petite analyse sécurité
 * R15 : Présentation de tout aspect qui met en valeur votre projet (non repris dans les autres points)
-* R16 : Références de sites et autres utilisés pour aider dans le projet
-* R17 : Résumé des interactions avec le client 
-* R18 : Fonctionnement du groupe, collaboration, résumé du timesheet, présentation des outils du projet
+* [R16 : Références de sites et autres utilisés pour aider dans le projet](https://github.com/nightcoding-ai/Azakana/wiki/R%C3%A9f%C3%A9rences-employ%C3%A9es-dans-le-cadre-du-projet)
+* [R17 : Résumé des interactions avec le client](https://github.com/nightcoding-ai/Azakana/wiki/Pr%C3%A9sentation-du-client)
+* [R18 : Fonctionnement du groupe, collaboration, résumé du timesheet, présentation des outils du projet](https://github.com/nightcoding-ai/Azakana/wiki/Fonctionnement-du-groupe)
 * R19 : Explication de ce qui a été utilisé pour respecter le cadre légal (GDPR, propriété intellectuelle,...)
 * R20 : Résumé et conclusion personnelle à remettre sur Moodle
