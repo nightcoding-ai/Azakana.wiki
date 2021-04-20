@@ -88,15 +88,14 @@ En tant que client et fondateur d'une nouvelle équipe je souhaite pouvoir plani
 
 <details>
 
+### Durée prévue : 1 à 2 jours
+
 ### SCENARIO
-En tant qu'utilisateur connecté ET membre d'une équipe, je souhaite pouvoir organiser/prévoir des séances de jeu avec le groupe sur un agenda visible par les membres.
+En tant qu'utilisateur connecté ET membre d'une équipe, je souhaite pouvoir organiser/prévoir des séances de jeu avec le groupe sur un agenda visible par les membres afin de disposer d'un support commun pour faciliter la communication.
 
 ### Pré-requis:  
 - Avant de pouvoir faire un planning d'équipe, il faut que la création d'équipe soit implémentée et fonctionnelle.
 - Un lien depuis la page de team management doit rediriger ici.
-
-Comment atteindre le planificateur ?  
-Il faut être connecté et appartenir à une équipe (peu importe sa taille) et aller dans l'onglet Team management dans la navbar. Une fois dedans, l'équipe s'affiche avec les membres et leurs informations et un lien doit amener sur cette page.
 
 ### Tâches:
 Le calendrier amène vers une page qui lui est destiné, il est disposé comme tel :  
