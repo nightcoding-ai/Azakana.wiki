@@ -159,3 +159,11 @@ En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu Leagu
 ### SCENARIO
 Le client clique sur l'onglet "E-sport", il est redirigé sur le site officiel de League of Legends, dans la partie E-sport, dans la langue Anglais.
 </details>
+
+## _User story 8 : Retour dans l'onglet principal_
+
+<details>
+
+###SCENARIO
+Le client clique sur le logo ou le nom d'Azakana (situé dans la barre de navigation en haut à gauche), il est directement redirigé, vers la page principale --> Voir US 1.
+</details>
