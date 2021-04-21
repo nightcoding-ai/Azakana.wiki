@@ -160,7 +160,7 @@ En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu Leagu
 Le client clique sur l'onglet "E-sport", il est redirigé sur le site officiel de League of Legends, dans la partie E-sport, dans la langue Anglais.
 </details>
 
-## _User story 8 : Retour dans l'onglet principal_
+## _User story 9 : Retour dans la page principale_
 
 <details>
 
