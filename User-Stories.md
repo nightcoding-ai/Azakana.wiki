@@ -164,6 +164,6 @@ Le client clique sur l'onglet "E-sport", il est redirigé sur le site officiel d
 
 <details>
 
-###SCENARIO
+### SCENARIO
 Le client clique sur le logo ou le nom d'Azakana (situé dans la barre de navigation en haut à gauche), il est directement redirigé, vers la page principale --> Voir US 1.
 </details>
