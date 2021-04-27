@@ -5,5 +5,4 @@ Généralement, chacun travaille seul sur ses modifications mais un coup de main
 
 ## Comportement de l'équipe 
 
-Actuellement dans l'équipe nous avons eu plusieurs soucis au niveau de la gestion du temps. Pour des problèmes personnels, activité comme le hackaton et d'autres. Mais nous avons une cohésion d'équipe qui est plutôt correcte ce qui nous permet de garder pied sur le projet. Actuellement nous avons accumulé pas mal de retards dû aux problèmes cités avant.
-
+L'équipe avance lentement suite à des fausses promesses de préparation ainsi qu'un manque d'implication.  
