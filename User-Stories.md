@@ -1,4 +1,8 @@
 ##  _User Story 1 : page d'accueil et recherche_
+
+<details>
+
+###Description 
 En tant que visiteur, joueur ou non joueur du jeu League of legends, je souhaite retrouver des informations PRECISES sur un compte UNIQUE dans une région UNIQUE parmi celles des serveurs de League of legends (Europe de l'Ouest, Europe de l'Est, Amérique de l'Ouest, Amérique de l'Est, Amérique  latine 1, Amérique latine 2, Japon, Russie, Oceanie, Turquie).  
 Les informations recherchées sont : 
 - le niveau du compte,
@@ -8,11 +12,7 @@ Les informations recherchées sont :
 - la description détaillée des 20 dernières parties, 
 - les top 3 des personnages les plus joués (nombre de parties jouées avec le personnage ainsi que le KDA (Kill, Death, Assist)).
 
-Aussi pouvoir accéder aux informations relatives à tous les champions joués dans toutes les saisons depuis la création du système de classement de League of Legends (2010).
-
-<details>
-
-### SCENARIO
+### Scenario
 Le client arrive sur la page d'accueil à l'adresse : _www.Azakana.com/index_. Celle-ci se présente sous cette forme :  
 
 ![index](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana_Index.png)
@@ -26,11 +26,13 @@ A droite un volet de navigation avec le choix des différentes saisons, chacune 
 ***
 
 ## _User Story 2 : création d'un compte sur Azakana_
-En tant que client , je souhaite m'inscrire sur le site d'Azakana, pour pouvoir profiter de l'avantage à l'accès de création d'équipe et du management de celle-ci. 
 
 <details>
 
-### SCENARIO
+### Description
+En tant que client , je souhaite m'inscrire sur le site d'Azakana, pour pouvoir profiter de l'avantage à l'accès de création d'équipe et du management de celle-ci.
+
+### Scenario
 Le client arrivé sur la page d'accueil _www.Azakana.com/index_ clique sur le lien en haut à droite "s'inscrire". Quand le visiteur a cliqué sur ledit lien, il est redirigé vers la page _www.Azakana.com/inscription_.  
 Maquette :  
 ![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana.png)
@@ -40,11 +42,13 @@ Il devra indiquer un nom de compte (respectant certaines restrictions), un mot d
 ***
 
 ## _User story 3 : connexion_
-En tant que client inscrit sur le site, Je souhaite pouvoir me connecter.
 
 <details>
 
-### SCENARIO
+### Description 
+En tant que client inscrit sur le site, Je souhaite pouvoir me connecter.
+
+### Scenario
 Le client qui s'est inscrit auparavant, se connecte via l'onglet "connexion", il est redirigé vers la page www.Azakana.com/connexion. 
 ![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana.png)
 Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel des deux est mauvais pour assurer une sécurité plus avancée), un message d'erreur apparaît : "Wrong username or password". Le client arrive à se connecter et est redirigé à la page www.Azakana.com/index/connected.
@@ -53,11 +57,12 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 ***
 
 ## _User Story 4 : création d'équipe_
-En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
 <details>
+### Description
+En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
-### SCENARIO
+### Scenario
 Le client connecté auparavant, se trouvant à la page _www.Azakana.com/index/connected_, clique sur le premier onglet dans le menu, et il est alors redirigé vers la page _www.Azakana/tmManagement_. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers _www.Azakana/tmManagement/nwTeam_.  
 Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.  
 
@@ -84,21 +89,27 @@ Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pou
 ***
 
 ## _User story 5 : planning d'équipe_
-En tant que client et fondateur d'une nouvelle équipe je souhaite pouvoir planifier via l'onglet "Team Management", des rendez-vous avec tous les joueurs.
 
 <details>
 
 ### Durée prévue : 1 à 2 jours
 
-### SCENARIO
-En tant qu'utilisateur connecté ET membre d'une équipe, je souhaite pouvoir organiser/prévoir des séances de jeu avec le groupe sur un agenda visible par les membres afin de disposer d'un support commun pour faciliter la communication.
+### Description
+En tant qu'utilisateur connecté ET membre d'une équipe, je souhaite pouvoir organiser/prévoir des séances de jeu avec le groupe, sur un agenda visible par les membres afin de disposer d'un support commun pour faciliter la communication.
+
+### Scenario 1: L'utilisateur est membre d'une équipe
+Etant donné que l'utilisateur est membre d'une équipe et qu'il ne s'est pas fait retirer les droits d'écriture sur le planning,
+lorsqu'il cliquera sur le lien du planning, il pourra voir et modifier les horaires notées.
+
+### Scenario 2: L'utilisateur est chef d'une équipe
+Etant donné que l'utilisateur est chef de l'équipe, il peut accéder au planning pour y écrire ou modifier le contenu ainsi que choisir qui possède les droits d'écriture.
 
 ### Pré-requis:  
 - Avant de pouvoir faire un planning d'équipe, il faut que la création d'équipe soit implémentée et fonctionnelle.
-- Un lien depuis la page de team management doit rediriger ici.
+- Un lien depuis la page de team management doit rediriger sur le planning.
 
 ### Tâches:
-Le calendrier amène vers une page qui lui est destiné, il est disposé comme tel :  
+Le calendrier est disposé comme tel :  
 - une semaine est affichée
 - on peut écrire dans les blocs (taille responsive en fonction de la longueur du texte)
 - un bouton "réinitialiser" (en blanc) doit pouvoir remettre à zéro tous les blocs
@@ -114,56 +125,49 @@ Si nécessaire, créer une feuille css dans le même répertoire en tant que "pl
 Pour que la User Story soit validée, il faut que:
 - le calendrier soit utilisable par plusieurs personnes
 - pouvoir stocker les infos des blocs dans la database
-- avoir un affichage commun avec tous les membres de l'équipe
+- avoir un affichage commun avec tous les membres de l'équipe (pas d'erreurs de synchronisation ou instances individuelles)
 - les boutons soient fonctionnels
+- seul le chef d'équipe puisse changer les droits d'écriture
 
 </details>
 
 ***
 
 ## _User Story 6 : accéder aux notes de patch officielles_
-En tant que client je souhaite pouvoir lire le dernière PATCH mis en jeu dans le jeu League Of Legends.
 
 <details>
 
-### SCENARIO
-Le client clique sur l'onglet "Patch notes" , Il apparait sur une page ou il pourra ouvrir les différents patch qui ont été mis sur league of legend cela.
-### EXPLICATION
-Acceptation: La us est validé si le client arrive sur une page et qu'il puisse accéder aux information que chacun des différents patch.  
-Prérequis: Il faut que l'api de riot et django puisse communiquer ensemble.  
-Lien d'accès: www.Azakana/patch  
-Input: il n'y a aucun champs à remplir, les textes afficher sur la page seront les informations traité par l'api et mis en page grâce à react.  
-API: L'api sera django qui va envoyer les données récupérer sur riot vers react.  
-Réussite: Il se passe rien de spécial juste l'utilisateur pourra voir les différents patch.  
-Erreur: Afficher un message d'erreur.  
+### Durée prévue: très rapide (moins d'une heure)
+
+### Description
+En tant que client je souhaite pouvoir me renseigner sur les changements récents implémentés dans le jeu League of Legends ainsi que les précédents patchs.
+
+### Scenario
+Le client clique sur l'onglet "Patch notes" , Il apparait sur une page avec un bouton central le redirigeant dans un nouvel onglet sur la page officielle des notes de patch de League of Legends.
+ 
 </details>
 
 ***
 
 ## _User Story 7 : taux de victoire par champion_
-En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de League of Legends disponibles, ainsi que le pourcentage de victoire de chacun d'entre eux.
 
 <details>
 
-### SCENARIO
+### Description
+En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de League of Legends disponibles, ainsi que le pourcentage de victoire de chacun d'entre eux.
+
+### Scenario
 Le client clique sur l'onglet "Champions", il est redirigé sur la page _www.Azakana.com/champs_. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
 </details>
 
 ***
 
 ## _User Story 8 : accéder à la plateforme de diffusion de flux officielle_
+
+<details>
+### Description
 En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu League of Legends.
 
-<details>
-
-### SCENARIO
+### Scenario
 Le client clique sur l'onglet "E-sport", il est redirigé sur le site officiel de League of Legends, dans la partie E-sport, dans la langue Anglais.
-</details>
-
-## _User story 9 : Retour dans la page principale_
-
-<details>
-
-### SCENARIO
-Le client clique sur le logo ou le nom d'Azakana (situé dans la barre de navigation en haut à gauche), il est directement redirigé, vers la page principale --> Voir US 1.
 </details>
