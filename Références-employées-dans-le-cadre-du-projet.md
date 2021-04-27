@@ -1,7 +1,12 @@
 Vidéos YouTube :  
 https://www.youtube.com/watch?v=JD-age0BPVo  
 https://www.youtube.com/watch?v=junWE5DoaVk  
-https://www.youtube.com/playlist?list=PLaAW9Pm6DcD7mMHJ0rKfqqklwgeBi8BOc
+https://www.youtube.com/playlist?list=PLaAW9Pm6DcD7mMHJ0rKfqqklwgeBi8BOc (playlist Christopher)
 
-Liens internet : 
+Liens internet :  
 https://github.com/briancodex/react-navbar-dropdown  
+https://farhanghazi17.medium.com/configuring-react-router-with-django-urls-ba3d918e8c10  
+https://blog.usejournal.com/serving-react-and-django-together-2089645046e4  
+https://www.techiediaries.com/create-react-app-django/  
+https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa  
+https://developer.riotgames.com/apis  
