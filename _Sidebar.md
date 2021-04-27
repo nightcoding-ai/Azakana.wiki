@@ -8,7 +8,7 @@
 * R6 : Diagramme de classe
 * [R7 : Justification choix db](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-la-base-de-donn%C3%A9es)
 * R8 : Diagramme db
-* R9 : Documentation API Rest
+* [R9 : Documentation API Rest](https://github.com/nightcoding-ai/Azakana/wiki/Description-de-l'API)
 * R10 : Manuel d'installation (=! utilisation)
 * [R11 : Tous les liens du projet (site, trello, clockify, ...)](https://github.com/nightcoding-ai/Azakana/wiki/Liens-des-outils-du-projet)
 * [R12 : Explication de l'utilisation git et GitHub : interactions, workflow, outils utilisés](https://github.com/nightcoding-ai/Azakana/wiki/Utilisation-git-et-GitHub)
