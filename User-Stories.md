@@ -64,9 +64,9 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
 ### Scenario
-Dans le cas d'un client connecté, créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.
-Dans le cas d'un client non-connecté, il aura besoin de passer par l'étape de connexion/inscription. Ensuite il pourra accéder à l'onglet de création d'équipe.
-Dans le cas d'un joueur invité, celui-ci recevra une notification lors de la connexion sur le site afin de lui indiquer qu'il peut rejoindre une équipe.
+Dans le cas d'un client connecté, créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.  
+Dans le cas d'un client non-connecté, il aura besoin de passer par l'étape de connexion/inscription. Ensuite il pourra accéder à l'onglet de création d'équipe.  
+Dans le cas d'un joueur invité, celui-ci recevra une notification lors de la connexion sur le site afin de lui indiquer qu'il peut rejoindre une équipe.  
 
 ### Tâches 
 - Le client doit savoir créer un nom d'équipe via un champ texte.
