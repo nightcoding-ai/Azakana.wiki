@@ -64,13 +64,14 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
 ### Scenario
-Le client connecté auparavant, se trouvant à la page _www.Azakana.com/index/connected_, clique sur le premier onglet dans le menu, et il est alors redirigé vers la page _www.Azakana/tmManagement_. Le client n'ayant pas d'équipe aura accès à un bouton "Créer mon équipe", le client est alors directement redirigé vers _www.Azakana/tmManagement/nwTeam_.  
-Le client créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.  
+Dans le cas d'un client connecté, créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". La page se rafraichit, une barre de recherche apparaît. Il écrit dedans pour rechercher l'utilisateur qu'il veut rajouter dans son équipe, si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.
+Dans le cas d'un client non-connecté, il aura besoin de passer par l'étape de connexion/inscription. Ensuite il pourra accéder à l'onglet de création d'équipe.
+Dans le cas d'un joueur invité, celui-ci recevra une notification lors de la connexion sur le site afin de lui indiquer qu'il peut rejoindre une équipe.
 
 ### Tâches 
 - Le client doit savoir créer un nom d'équipe via un champ texte.
 - Si le nom de son équipe est déjà utilisé il faudra afficher un message d'erreur "Name already used".
-- Une fois que l'équipe est crée il pourra ajouter des utilisateurs via une barre de recherche, ce sont les pseudos dans le jeu qui seront la lien pour ajouter un joueur. 
+- Une fois que l'équipe est crée il pourra ajouter des utilisateurs via une barre de recherche, ce sont les pseudos dans le jeu qui seront la lien pour ajouter un joueur. C'est le même fonctionnement que la recherche de profil de la US1.
 - En cas d'utilisateur introuvable, aucun message d'erreur s'affiche, il faut simplement que l'utilisateur entre un pseudo existant.
 - Si un utilisateur est invité dans une équipe il devra créer un compte lié à son compte league of legends, il recevra une notification qu'il est invité.
 - Le créateur de l'équipe aura la possibilité d'ajouter une image.
