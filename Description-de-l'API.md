@@ -1,11 +1,9 @@
 ## API
+Pour développer notre API, nous allons utiliser Postman. Celui-ci nous aidera à mettre en place notre API en la détaillant et la testant rapidement.
 
-## Ressources
+Voici les différents endpoints de l'API.
 
-## Endpoints
-
-## Paramètres
-
-## Réponses
-
-## Exemples
+| Méthode |     URL     | Description|
+| ------- | ----------- | ---------- | 
+| GET     |     /users     |   Ajoute un utilisateur dans la base de données     | 
+| POST |    /auth|   Crée une connexion de l'utilisateur en renvoyant un token d'authentification     | 
