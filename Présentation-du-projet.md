@@ -2,10 +2,15 @@
 Nous allons offrir une application web permettant à des utilisateurs du jeu 'League Of Legends' et des personnes qui n'ont pas besoin d'avoir crée un compte sur le jeu. Le site aura une page d'accueil comportant une barre de recherche pour que l'utilisateur puisse chercher un profil à sa guise. Sur cette même page d'accueil il y aura un menu de navigation vers d'autres liens :
 
 - Connexion
+- Inscription
 - Statistics
 - Team management
 - Patch notes
 - E-sport
+
+La page connexion va permettre aux joueurs ayant un compte sur le site de venir se connecter en complétant un formulaire de connexion qui requis un pseudo et un mot de passe. Comme ça les utilisateurs connecté pourront avoir accès aux fonctionnalités de team.
+
+La page inscription servira aux utilisateurs de venir créer un compte sur le site pour pouvoir avoir accès aux fonctionnalités de team.
 
 La page statistics va concerner le grade actuel du joueur, ses grades précédents via un menu de navigation avec les différentes saisons depuis que le jeu existe. On pourra également retrouver son niveau dans le jeu, ses champions les plus joués ou encore son historique de partie très détaillé.
 
