@@ -159,7 +159,15 @@ Le client clique sur l'onglet "Patch notes" , Il apparait sur une page avec un b
 En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de League of Legends disponibles, ainsi que le pourcentage de victoire de chacun d'entre eux.
 
 ### Scenario
-Le client clique sur l'onglet "Champions", il est redirigé sur la page _www.Azakana.com/champs_. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
+Le client clique sur l'onglet "Champions", il est redirigé sur la page _www.Azakana.com/champions. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
+### EXPLICATION
+Acceptation: La us est validé si le client arrive sur une page et qu'il puisse accéder aux informations du taux de victoire pour chaque champion.  
+Prérequis: Il faut que l'api de riot et django puisse communiquer ensemble et avoir accès aux informations de l'utilisateur et donc être connecté sur le site en ayant lié son compte RIOT.  
+Lien d'accès: www.Azakana/champions. 
+Input: il n'y a aucun champs à remplir, les textes afficher sur la page seront les informations traitées par l'api et mis en page grâce à react.  
+API: L'api sera django qui va envoyer les données récupérer sur riot vers react.  
+Réussite: Il se passe rien de spécial juste l'utilisateur pourra voir ses différents taux de victoire avec les champions.  
+Erreur: Afficher un message d'erreur.  
 </details>
 
 ***
