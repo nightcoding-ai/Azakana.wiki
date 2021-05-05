@@ -6,6 +6,6 @@ Généralement, chacun travaille seul sur ses modifications mais un coup de main
 
 ## Comportement de l'équipe 
 
-L'équipe avance lentement suite à des fausses promesses de préparation ainsi qu'un manque d'implication.  
-Tout le monde ne partage pas un temps de travail similaire, certains ont des problèmes de disponibilité, d'autres ont besoin qu'une tâche technique ou une US soit fonctionnelle pour continuer.  
-Difficile d'avancer sans devoir faire le boulot d'un collègue.
+Après un début lent suite à l'intégration de technologies nouvelles et l'apprentissage de celles-ci, le groupe peut enfin se concentrer sur le développement de ses user stories.  
+
+La synergie s'améliore, les tâches sont mieux délimitées, l'entraide est de mise. Les messages sur le serveur Discord sont plus fréquents et pertinents.  
