@@ -1,8 +1,9 @@
 ##  _User Story 1 : page d'accueil et recherche_
 
 <details>
+ 
 
-###Estimation de temps : 3 jours
+###Estimation de temps : 3 jours 
 ###Description 
 En tant que visiteur, joueur ou non joueur du jeu League of legends, je souhaite retrouver des informations PRECISES sur un compte UNIQUE dans une région UNIQUE parmi celles des serveurs de League of legends (Europe de l'Ouest, Europe de l'Est, Amérique de l'Ouest, Amérique de l'Est, Amérique  latine 1, Amérique latine 2, Japon, Russie, Oceanie, Turquie).  
 Les informations recherchées sont : 
