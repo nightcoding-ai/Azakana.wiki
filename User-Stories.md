@@ -12,7 +12,6 @@ Les informations recherchées sont :
 - la description détaillée des 20 dernières parties, 
 - les top 3 des personnages les plus joués (nombre de parties jouées avec le personnage ainsi que le KDA (Kill, Death, Assist)).
 
-###Estimation de temps : 3 jours.
 ### Scenario
 Le client arrive sur la page d'accueil à l'adresse : _www.Azakana.com/index_. Celle-ci se présente sous cette forme :  
 
