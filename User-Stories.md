@@ -2,8 +2,6 @@
 
 <details>
  
-
-###Estimation de temps : 3 jours 
 ###Description 
 En tant que visiteur, joueur ou non joueur du jeu League of legends, je souhaite retrouver des informations PRECISES sur un compte UNIQUE dans une région UNIQUE parmi celles des serveurs de League of legends (Europe de l'Ouest, Europe de l'Est, Amérique de l'Ouest, Amérique de l'Est, Amérique  latine 1, Amérique latine 2, Japon, Russie, Oceanie, Turquie).  
 Les informations recherchées sont : 
@@ -14,6 +12,7 @@ Les informations recherchées sont :
 - la description détaillée des 20 dernières parties, 
 - les top 3 des personnages les plus joués (nombre de parties jouées avec le personnage ainsi que le KDA (Kill, Death, Assist)).
 
+###Estimation de temps : 3 jours.
 ### Scenario
 Le client arrive sur la page d'accueil à l'adresse : _www.Azakana.com/index_. Celle-ci se présente sous cette forme :  
 
