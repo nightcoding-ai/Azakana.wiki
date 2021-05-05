@@ -60,6 +60,7 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 
 <details>
 
+### Estimation de temps : 3 jours
 ### Description
 En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
