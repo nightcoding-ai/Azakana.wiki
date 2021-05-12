@@ -60,6 +60,7 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 
 <details>
 
+## User story 4.1 : pouvoir créer une équipe
 ### Estimation de temps : 3 jours
 ### Description
 En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
@@ -85,8 +86,14 @@ Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pou
 
 ### Critères d'acceptation
 - La totalité des fonctionnalités citées doivent être fonctionnel entièrement.
-- La partie visuel doit respecter les codes couleurs de la page Home.
+- La partie visuelle doit respecter les codes couleurs de la page Home.
 - Le code est bien fait avec les mêmes langages (Django, React).
+
+## User story 4.2 : Pouvoir rejoindre une équipe
+
+## User story 4.3 : ajouter des membres tant que chef d'équipe
+
+## User story 4.4 : Quitter une équipe/choisir un nouveau chef
 </details>
 
 ***
