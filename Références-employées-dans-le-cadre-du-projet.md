@@ -12,3 +12,4 @@ https://blog.usejournal.com/serving-react-and-django-together-2089645046e4
 https://www.techiediaries.com/create-react-app-django/  
 https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa  
 https://developer.riotgames.com/apis  
+https://www.npmjs.com/package/js-cookie
