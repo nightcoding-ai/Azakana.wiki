@@ -13,7 +13,7 @@
 * [R11 : Tous les liens du projet (site, trello, clockify, ...)](https://github.com/nightcoding-ai/Azakana/wiki/Liens-des-outils-du-projet)
 * [R12 : Explication de l'utilisation git et GitHub : interactions, workflow, outils utilisés](https://github.com/nightcoding-ai/Azakana/wiki/Utilisation-git-et-GitHub)
 * [R13 : Présentation tests unitaires, d'intégration, end to end](https://github.com/nightcoding-ai/Azakana/wiki/Testing-summary)
-* R14 : Présentation aspects sécurité, avec petite analyse sécurité
+* [R14 : Présentation aspects sécurité, avec petite analyse sécurité](https://github.com/nightcoding-ai/Azakana/wiki/S%C3%A9curit%C3%A9)
 * R15 : Présentation de tout aspect qui met en valeur votre projet (non repris dans les autres points)
 * [R16 : Références de sites et autres utilisés pour aider dans le projet](https://github.com/nightcoding-ai/Azakana/wiki/R%C3%A9f%C3%A9rences-employ%C3%A9es-dans-le-cadre-du-projet)
 * [R17 : Résumé des interactions avec le client](https://github.com/nightcoding-ai/Azakana/wiki/Pr%C3%A9sentation-du-client)
