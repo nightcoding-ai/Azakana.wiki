@@ -159,22 +159,21 @@ Le client clique sur l'onglet "Patch notes" , Il apparait sur une page avec un b
 
 ***
 
-## _User Story 7 : taux de victoire par champion_
+## _User Story 7 : Liste des Champions
 
 <details>
 
 ### Description
-En tant que client je souhaite pouvoir voir l'INTEGRALITE  des champions de League of Legends disponibles, ainsi que le pourcentage de victoire de chacun d'entre eux.
+En tant que client je souhaite pouvoir voir l'INTEGRALITE des champions de League of Legends disponibles, ainsi que leurs statistiques.
 
 ### Scenario
-Le client clique sur l'onglet "Champions", il est redirigé sur la page _www.Azakana.com/champions. Il peut voir chacun des champions dans une liste de 10 champions par ligne. Il peut voir le pourcentage de victoire d'un champions en cliquant sur son icône.
+Le client clique sur l'onglet "Champions", il est redirigé sur la page _www.Azakana.com/champions. Il peut voir chacun des champions afficher chacun dans un bouton. En cliquant sur le bouton du champion voulu, la page sera rafraichi et l'utilisateur pourra donc voir les stats de ce champion.
 ### EXPLICATION
-Acceptation: La us est validé si le client arrive sur une page et qu'il puisse accéder aux informations du taux de victoire pour chaque champion. 
-Prérequis: Il faut que l'api de riot et django puisse communiquer ensemble et avoir accès aux informations de l'utilisateur et donc être connecté sur le site en ayant lié son compte RIOT.  
+Acceptation: La us est validé si le client arrive sur une page et qu'il puisse accéder aux informations des statistiques pour chaque champion en cliquant sur le bouton du champion souhaité. 
+Prérequis: Il faut que l'api de riot et django puisse communiquer ensemble.  
 Lien d'accès: www.Azakana/champions. 
 Input: il n'y a aucun champs à remplir, les textes afficher sur la page seront les informations traitées par l'api et mis en page grâce à react.  
-API: L'api sera django qui va envoyer les données récupérer sur riot vers react.  
-/api/champions
+API: L'api sera django qui va envoyer les données récupérer sur riot vers react.  /api/champions 
 Réussite: Il se passe rien de spécial juste l'utilisateur pourra voir ses différents taux de victoire avec les champions.  
 Erreur: Afficher un message d'erreur.  
 </details>
@@ -188,5 +187,5 @@ Erreur: Afficher un message d'erreur.
 En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu League of Legends.
 
 ### Scenario
-Le client clique sur l'onglet "E-sport", il est redirigé sur le site officiel de League of Legends, dans la partie E-sport, dans la langue Anglais.
+Le client clique sur l'onglet "E-sport", arrivé sur cette page il peut choisir 4 streamers différents dont leurs noms seront affiché dans des boutons. En cliquant sur le bouton, un stream se lancera avec le streamer sélectionné. Par défaut il y a déjà un stream qui est lancé sur le premier streamer de la liste.
 </details>
