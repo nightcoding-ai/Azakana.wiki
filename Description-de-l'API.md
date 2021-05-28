@@ -4,13 +4,15 @@ Voici un lien vers un workspace Postman public. Dans celui-ci nous avons détail
 
 Voici les différents endpoints de l'API.
 
-| Méthode | Paramètres |     URL     | Description|
-| ------- | ----------- | ---------- | ---------- |
-| POST |  username, password |    api/rest-auth/   |   Renvoie un token d'authentification pour l'utilisateur    | 
-| POST    |username, password1,password2, email|    api/rest-auth/registration/     |   Ajoute un utilisateur dans la base de données.     | 
-| GET | / |    /api/Champions/     |   Renvoie la liste des champions de league of legends of leurs caractéristiques     | 
-| GET     | str:server,  str:pseudo|    /api/profile/**{server}/{pseudo}**    |   Renvoie les données d'un utilisateur (son nom, niveau, l'id de son icone ainsi que différents id cryptés utilisables pour les prochaines requêtes).    | 
-| GET     |   str:server,  str:summonerId|  /api/ranks/**{server}/{summonerId}** |   Renvoie les stats globales de parties classées d'un utilisateur (son nombre de parties, les victoires/défaites et le mode dans lequel il a joué).    | 
-| GET     |    str:server,  str:summonerId| /api/masteries/**{server}/{summonerId}**     |   Renvoie les points de maitrises de tous les champions joués par un utilisateur.   | 
-| GET     |    str:fullserver,  str:summonerPuuid| /api/history/**{fullserver}/{summonerPuuid}**  |  Renvoie un tableau de string contenant les ID des 10 dernières parties. |
-| GET     |    str:server,  str:idGame | /api/details/**{server}/{idGame}** |  Renvoie un objet JSON avec TOUTES les informations de la partie sur base de l'id passé en paramètre.
+| Méthode | Paramètres | Type |     URL     | Description|
+| ------- | ---------- | ---- | ----------- | ---------- |
+| POST |  username, password |strings dans un formulaire |   ```/api/rest-auth/```   |   Renvoie un token d'authentification pour l'utilisateur    | 
+| POST    |  username, password1, password2, email|strings dans un formulaire|    ```/api/rest-auth/registration/```     |   Ajoute un utilisateur dans la base de données en remplissant les champs "username", "password" et "email". (le champ "team" est vide par défaut)    | 
+| GET | / | / |    ```/api/Champions/```     |   Renvoie la liste des champions de league of legends of leurs caractéristiques     | 
+| GET | / | / | ```/api/teams/``` | Renvoie un tableau d'objets contenant TOUS les utilisateurs dans la base de données en JSON. Les objets sont composés ainsi:  ```{"username":string, "team":int}``` |
+| GET | index | integer | ```/api/teams/index/```| |
+| GET     |  server,  pseudo|string|    ```/api/profile/{server}/{pseudo}```    |   Renvoie les données d'un utilisateur (son nom, niveau, l'id de son icone ainsi que différents id cryptés utilisables pour les prochaines requêtes).    | 
+| GET     |   server,  summonerId|string|  ```/api/ranks/{server}/{summonerId}``` |   Renvoie les stats globales de parties classées d'un utilisateur (son nombre de parties, les victoires/défaites et le mode dans lequel il a joué).    | 
+| GET     |    server,  summonerId|string| ```/api/masteries/{server}/{summonerId}```     |   Renvoie les points de maitrises de tous les champions joués par un utilisateur.   | 
+| GET     |    fullserver,  summonerPuuid|string| ```/api/history/{fullserver}/{summonerPuuid}```  |  Renvoie un tableau de string contenant les ID des 10 dernières parties. |
+| GET     |    server,  idGame |string| ```/api/details/{server}/{idGame}``` |  Renvoie un objet JSON avec TOUTES les informations de la partie sur base de l'id passé en paramètre ainsi que le serveur choisi.
