@@ -6,9 +6,9 @@ Voici les différents endpoints de l'API.
 
 | Méthode | Paramètres |     URL     | Description|
 | ------- | ----------- | ---------- | ---------- |
-| GET|  / |    /users   |   Renvoie les utilisateurs.    | 
-| POST    |username, password, email|     /users     |   Ajoute un utilisateur dans la base de données.     | 
-| POST    | usnermane, password|   /auth|   Crée une connexion de l'utilisateur en renvoyant un token d'authentification.     | 
+| POST |  username, password |    api/rest-auth/   |   Renvoie un token d'authentification pour l'utilisateur    | 
+| POST    |username, password1,password2, email|    api/rest-auth/registration/     |   Ajoute un utilisateur dans la base de données.     | 
+| GET | / |    /api/Champions/     |   Renvoie la liste des champions de league of legends of leurs caractéristiques     | 
 | GET     | str:server,  str:pseudo|    /api/profile/**{server}/{pseudo}**    |   Renvoie les données d'un utilisateur (son nom, niveau, l'id de son icone ainsi que différents id cryptés utilisables pour les prochaines requêtes).    | 
 | GET     |   str:server,  str:summonerId|  /api/ranks/**{server}/{summonerId}** |   Renvoie les stats globales de parties classées d'un utilisateur (son nombre de parties, les victoires/défaites et le mode dans lequel il a joué).    | 
 | GET     |    str:server,  str:summonerId| /api/masteries/**{server}/{summonerId}**     |   Renvoie les points de maitrises de tous les champions joués par un utilisateur.   | 
