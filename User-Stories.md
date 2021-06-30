@@ -183,6 +183,7 @@ Erreur: Afficher un message d'erreur.
 ## _User Story 8 : accéder à la plateforme de diffusion de flux officielle_
 
 <details>
+
 ### Description
 En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu League of Legends.
 
