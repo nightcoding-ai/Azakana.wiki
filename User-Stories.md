@@ -60,7 +60,7 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 
 <details>
 
-## User story 4.1 : pouvoir créer une équipe
+## User story 4.0 : pouvoir créer une équipe
 ### Estimation de temps : 3 jours
 ### Description
 En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
@@ -89,11 +89,34 @@ Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pou
 - La partie visuelle doit respecter les codes couleurs de la page Home.
 - Le code est bien fait avec les mêmes langages (Django, React).
 
-## User story 4.2 : Pouvoir rejoindre une équipe
+## User story 4.1 : rejoindre une équipe (modifié par Simon Périquet le 14/08)
+###Estimation de temps : 3 jours
+###Description
+En tant que joueur connecté je souhaite pouvoir rejoindre une équipe qui existe sur Azakana.
 
-## User story 4.3 : ajouter des membres tant que chef d'équipe
+###Scénario
+L'utilisateur connecté se dirige sur l'onglet "Equipe", de là il peut cliquer sur le bouton rejoindre une équipe. La liste des équipes s'afficher, l'utilisateur peut alors cliquer sur celle qui désire rejoindre.
 
-## User story 4.4 : Quitter une équipe/choisir un nouveau chef
+###Tâches 
+-L'utilisateur ne doit pas pouvoir rejoindre une équipe qui est déjà pleine.
+-Si l'utilisateur rejoint une équipe déjà pleine, un message d'erreur s'affiche.
+
+
+
+## User story 4.2 : ajouter des membres tant que chef d'équipe (modifié par Simon Périquet le 14/08)
+###Estimation de temps : 1 jour
+###Description
+En tant que chef de ma propre équipe je souhaite rajouter des membres dans mon équipe.
+
+###Scénario
+L'utilisateur connecté se rend dans l'onglet équipe où il peut modifier son équipe, de là selon la place disponible dans son équipe, il peut rajouter des joueurs dans celle-ci.
+
+###Tâches 
+-L'utilisateur ne peut pas rajouter plus de 4 joueurs.
+-Le joueur recherché doit exister dans la base de donnée d'Azakana.
+
+
+
 </details>
 
 ***
