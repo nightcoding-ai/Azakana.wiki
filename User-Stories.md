@@ -135,7 +135,7 @@ Etant donné que l'utilisateur est membre d'une équipe et qu'il ne s'est pas fa
 lorsqu'il cliquera sur le lien du planning, il pourra voir et modifier les horaires notées.
 
 ### Scenario 2: L'utilisateur est chef d'une équipe
-Etant donné que l'utilisateur est chef de l'équipe, il peut accéder au planning pour y écrire ou modifier le contenu ainsi que choisir qui possède les droits d'écriture.
+Etant donné que l'utilisateur est chef de l'équipe, il peut accéder au planning pour y écrire ou modifier le contenu des autres utilisateurs.
 
 ### Pré-requis:  
 - Avant de pouvoir faire un planning d'équipe, il faut que la création d'équipe soit implémentée et fonctionnelle.
