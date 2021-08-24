@@ -215,10 +215,11 @@ Le client clique sur l'onglet "E-sport", arrivé sur cette page il peut choisir 
 </details>
 
 ## User Story 9 : Images Champions:  
+<details>  
 
 ### Description  
 En tant qu'admin je peux ajouter ou supprimer une photo pour un champion sur la page de celui-ci.
 
 ### Scenario  
 Je suis sur la page du champion, en cliquant sur un bouton afficher à l'écran je peux ajouter une photo pour un champion. Dans le cas ou il y a déjà une photo je peux alors décider de supprimer la photo.
-
+</details>
