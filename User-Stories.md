@@ -15,13 +15,12 @@ Les informations recherchées sont :
 ### Scenario
 Le client arrive sur la page d'accueil à l'adresse : _www.Azakana.com/index_. Celle-ci se présente sous cette forme :  
 
-![index](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana_Index.png)
+![index](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US1_base.png)
 Dans la barre de recherche, il inscrit le pseudonyme du compte à rechercher (si le pseudo n'existe pas, une erreur sera affichée). Dans le cas où tout s'est bien passé, le client accède à la page relative au compte recherché : _www.Azakana.com/nom_joueur/id_joueur/api_key_.  
-Sur cette page, il retrouvera au centre un historique des parties coloré (vert pour les victoires, rouge pour les défaites), avec les noms de joueurs de chaque partie, les champions qu'ils ont joués, leur KDA, les objets achetés durant la partie.  
+Sur cette page, il retrouvera au centre un historique des parties.
 Exemple :  
-![search](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana-SearchSummoner.png)
-A droite un volet de navigation avec le choix des différentes saisons, chacune sera composée de toutes les données relatives à la saison. Le client pourra avoir accès via un affichage sur la droite des 3 personnages les plus joués du compte recherché. Le nom, le niveau du compte ainsi que son rang et le nombre de partie avec le pourcentage de victoire seront affichés au-dessus de l'historique. Ce dernier (l'historique) sera cliquable afin de développer les informations qui y sont liées.
-</details>
+![search](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US1_recherche.png)
+
 
 ***
 
