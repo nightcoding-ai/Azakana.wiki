@@ -182,7 +182,7 @@ Le client clique sur l'onglet "Patch notes" , Il apparait sur une page avec un b
 
 ***
 
-## _User Story 7 : Liste des Champions
+## User Story 7 : Liste des Champions
 
 <details>
 
@@ -213,3 +213,12 @@ En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu Leagu
 ### Scenario
 Le client clique sur l'onglet "E-sport", arrivé sur cette page il peut choisir 4 streamers différents dont leurs noms seront affiché dans des boutons. En cliquant sur le bouton, un stream se lancera avec le streamer sélectionné. Par défaut il y a déjà un stream qui est lancé sur le premier streamer de la liste.
 </details>
+
+## User Story 9 : Images Champions:  
+
+### Description  
+En tant qu'admin je peux ajouter ou supprimer une photo pour un champion sur la page de celui-ci.
+
+### Scenario  
+Je suis sur la page du champion, en cliquant sur un bouton afficher à l'écran je peux ajouter une photo pour un champion. Dans le cas ou il y a déjà une photo je peux alors décider de supprimer la photo.
+
