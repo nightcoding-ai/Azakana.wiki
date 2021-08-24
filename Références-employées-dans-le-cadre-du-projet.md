@@ -28,8 +28,6 @@ https://developer.riotgames.com/apis
 https://www.npmjs.com/package/js-cookie
 
 ##Simon Périquet
-###Seconde session
-
 ###Liens internet
 
 | Hébergement des images et vidéos du site.
