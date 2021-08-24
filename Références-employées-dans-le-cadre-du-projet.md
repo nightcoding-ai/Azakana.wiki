@@ -27,9 +27,7 @@ Liens internet :
 https://developer.riotgames.com/apis  
 https://www.npmjs.com/package/js-cookie
 
-##Simon Périquet
-
-
+### Simon Périquet
 Hébergement des images et vidéos du site.
 https://www.casimages.com/
 
