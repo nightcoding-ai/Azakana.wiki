@@ -137,6 +137,7 @@ lorsqu'il cliquera sur le lien du planning, il pourra voir et modifier les horai
 
 ### Scenario 2: L'utilisateur est chef d'une équipe
 Etant donné que l'utilisateur est chef de l'équipe, il peut accéder au planning pour y écrire ou modifier le contenu des autres utilisateurs.
+![planning](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US5_planning_equipe.png)
 
 ### Pré-requis:  
 - Avant de pouvoir faire un planning d'équipe, il faut que la création d'équipe soit implémentée et fonctionnelle.
@@ -178,6 +179,7 @@ En tant que client je souhaite pouvoir me renseigner sur les changements récent
 
 ### Scenario
 Le client clique sur l'onglet "Patch notes" , Il apparait sur une page avec un bouton central le redirigeant dans un nouvel onglet sur la page officielle des notes de patch de League of Legends.
+![notes de patch](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US6_notespatch.png)
  
 </details>
 
@@ -199,7 +201,9 @@ Lien d'accès: www.Azakana/champions.
 Input: il n'y a aucun champs à remplir, les textes afficher sur la page seront les informations traitées par l'api et mis en page grâce à react.  
 API: L'api sera django qui va envoyer les données récupérer sur riot vers react.  /api/champions 
 Réussite: Il se passe rien de spécial juste l'utilisateur pourra voir ses différents taux de victoire avec les champions.  
-Erreur: Afficher un message d'erreur.  
+Erreur: Afficher un message d'erreur.
+![champions](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US7_Champions.png)
+  
 </details>
 
 ***
@@ -213,6 +217,7 @@ En tant que client je souhaite pouvoir voir les matchs compétitifs du jeu Leagu
 
 ### Scenario
 Le client clique sur l'onglet "E-sport", arrivé sur cette page il peut choisir 4 streamers différents dont leurs noms seront affiché dans des boutons. En cliquant sur le bouton, un stream se lancera avec le streamer sélectionné. Par défaut il y a déjà un stream qui est lancé sur le premier streamer de la liste.
+![stream](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US8_flux.png)
 </details>
 
 ## User Story 9 : Images Champions:  
