@@ -21,6 +21,7 @@ Sur cette page, il retrouvera au centre un historique des parties.
 Exemple :  
 ![search](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US1_recherche.png)
 
+</details>
 
 ***
 
@@ -49,7 +50,7 @@ En tant que client inscrit sur le site, Je souhaite pouvoir me connecter.
 
 ### Scenario
 Le client qui s'est inscrit auparavant, se connecte via l'onglet "connexion", il est redirigé vers la page www.Azakana.com/connexion. 
-![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana.png)
+![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US3_login.png)
 Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel des deux est mauvais pour assurer une sécurité plus avancée), un message d'erreur apparaît : "Wrong username or password". Le client arrive à se connecter et est redirigé à la page www.Azakana.com/index/connected.
 </details>
 
