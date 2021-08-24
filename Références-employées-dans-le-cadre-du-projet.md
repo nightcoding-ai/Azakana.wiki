@@ -28,6 +28,7 @@ https://developer.riotgames.com/apis
 https://www.npmjs.com/package/js-cookie
 
 ### Simon Périquet
+## Liens internet
 Hébergement des images et vidéos du site.
 https://www.casimages.com/
 
@@ -74,7 +75,7 @@ Voir la base de données.
 http://sqliteviewer.flowsoft7.com/  
 
 
-##Vidéos YouTube
+## Vidéos YouTube
 
 Requête api pour le POST du formulaire.
 https://www.youtube.com/watch?v=xtQ74HKTOwY&ab_channel=GreatAdib  
