@@ -1,5 +1,5 @@
 ### Rapport du projet
-* R0 : lien vers l'application et vidéo de présentation
+* [R0 : lien vers l'application et vidéo de présentation](https://github.com/nightcoding-ai/Azakana/wiki/Lien-de-l'application-&-vid%C3%A9o-de-pr%C3%A9sentation)
 * [R1 : Description du projet](https://github.com/nightcoding-ai/Azakana/wiki/Pr%C3%A9sentation-du-projet)
 * [R2 : User stories](https://github.com/nightcoding-ai/Azakana/wiki/User-Stories)
 * [R3 : Justification choix back end](https://github.com/nightcoding-ai/Azakana/wiki/Justification-pour-les-choix-des-technologies-backend)
