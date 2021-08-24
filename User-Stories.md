@@ -34,7 +34,7 @@ En tant que client , je souhaite m'inscrire sur le site d'Azakana, pour pouvoir 
 ### Scenario
 Le client arrivé sur la page d'accueil _www.Azakana.com/index_ clique sur le lien en haut à droite "s'inscrire". Quand le visiteur a cliqué sur ledit lien, il est redirigé vers la page _www.Azakana.com/inscription_.  
 Maquette :  
-![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Azakana.png)
+![login](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US2_inscription.png)
 Il devra indiquer un nom de compte (respectant certaines restrictions), un mot de passe à vérifier en le tapant une seconde fois et une adresse e-mail pour valider l'inscription. Après s'être inscrit le client est redirigé vers la page d'accueil des utilisateurs connectés, à l'adresse www.Azakana.com/index/connected.
 </details>
 
