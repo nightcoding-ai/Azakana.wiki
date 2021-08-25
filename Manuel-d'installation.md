@@ -73,7 +73,7 @@ py .\manage.py runserver
 
 </details>
 
-# Tips
+### Tips
 
 <details>
 
