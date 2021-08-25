@@ -60,7 +60,7 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 
 <details>
 
-## User story 4.0 : pouvoir créer une équipe
+## User story 4.1 : pouvoir créer une équipe
 ### Estimation de temps : 3 jours
 ### Description
 En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
@@ -90,7 +90,7 @@ Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pou
 - La partie visuelle doit respecter les codes couleurs de la page Home.
 - Le code est bien fait avec les mêmes langages (Django, React).
 
-## User story 4.1 : rejoindre une équipe (modifié par Simon Périquet le 14/08)
+## User story 4.2 : rejoindre une équipe (modifié par Simon Périquet le 14/08)
 ###Estimation de temps : 3 jours
 ###Description
 En tant que joueur connecté je souhaite pouvoir rejoindre une équipe qui existe sur Azakana.
@@ -104,7 +104,7 @@ L'utilisateur connecté se dirige sur l'onglet "Equipe", de là il peut cliquer 
 
 
 
-## User story 4.2 : ajouter des membres tant que chef d'équipe (modifié par Simon Périquet le 14/08)
+## User story 4.3 : ajouter des membres tant que chef d'équipe (modifié par Simon Périquet le 14/08)
 ###Estimation de temps : 1 jour
 ###Description
 En tant que chef de ma propre équipe je souhaite rajouter des membres dans mon équipe.
