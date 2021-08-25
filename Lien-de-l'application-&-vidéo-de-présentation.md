@@ -1,6 +1,6 @@
 ### Lien de l'application
 
-https://www.Azakana.com
+https://www.azakana.fr
 
 ### Vidéo de présentation
 
