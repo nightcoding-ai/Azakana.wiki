@@ -1,5 +1,7 @@
 ### Etape 1 Téléchargement de l'ensemble des fichiers
 
+<details>
+
 Rendez vous à l' URL suivante : https://github.com/nightcoding-ai/Azakana.
 
 Via le bouton **Code** :
@@ -8,12 +10,15 @@ Soit : Choississez l'option _Open with Github Desktop_ si celle-ci est installé
 
 ![githubdesktop](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/manuel/Manuel_Installation_etape1_choix1.png)
 
-
-
 Soit : Choississez l'option _Download zip_ pour télécharger les fichiers sous forme de dossier .Zip. Il suffit alors de l'extraire où vous le souhaitez.
+
 ![githubzip](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/manuel/Manuel_Installation_etape1_choix2.png)
 
+</details>
+
 ### Etape 2 Installer Django et ses dépendances
+
+<details>
 
 Vous pouvez choisir de suivre le tutoriel de la documentation de Django officielle pour installer Django à l'URL suivante : https://docs.djangoproject.com/fr/3.2/howto/windows/
 
@@ -49,8 +54,11 @@ python -m pip install django-allauth
 
 ```
 
+</details>
 
 ### Etape 3 : Lancer le serveur sur votre machine
+
+<details>
 
 ```
 py .\manage.py runserver
@@ -63,9 +71,11 @@ py .\manage.py runserver
 
 2) Suivez les mêmes étapes que pour Windows ( **CAUTION** Les commandes n'ont pas la même forme sous MacOs )
 
-
+</details>
 
 # Tips
+
+<details>
 
 Si vous décidez de développer:
 
@@ -85,6 +95,7 @@ py .\manage.py runserver
 
 ```
 
+</details>
 
 
 
