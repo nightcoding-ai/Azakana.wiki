@@ -22,11 +22,6 @@ Tout les autres utilisateurs qui se connecterons ne pourront pas avoir accès à
 La base de données est dans un premier temps sécurisé sur le vps grâce à fail2ban qui permet de bloquer les intrus. Ensuite, il y a un maximum de tentatives de connexion à la DB.  
 Lorsque la base de données à besoin de faire des requêtes POST. Elle fait un requête GET d'un token donnant la permission d'écrite dans la base de données.
 
-# RGPD 
-
-L'utilisateur est averti sur le site web grâce à un footer qui explique que certaines informations sont utilisé pour le bon fonctionnement du site web. 
-Mais nous n'utilisons pas les données à des fins commerciales (publicités, revente , etc).  
-Nous utilisons des cookies l'utilisateur est donc averties dans le footer que un cookie est utilisé pour l'identifier sur le site web. Le cookie sert qu'a cela.  
 
 
 # Outils de vérification
