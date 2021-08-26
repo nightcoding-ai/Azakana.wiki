@@ -19,4 +19,4 @@
 * [R17 : Résumé des interactions avec le client](https://github.com/nightcoding-ai/Azakana/wiki/Pr%C3%A9sentation-du-client)
 * [R18 : Fonctionnement du groupe, collaboration, résumé du timesheet, présentation des outils du projet](https://github.com/nightcoding-ai/Azakana/wiki/Fonctionnement-du-groupe)
 * [R19 : Explication de ce qui a été utilisé pour respecter le cadre légal (GDPR, propriété intellectuelle,...)](https://github.com/nightcoding-ai/Azakana/wiki/GDPR)
-* R20 : Résumé et conclusion personnelle à remettre sur Moodle
+* [R20 : Résumé et conclusion personnelle à remettre sur Moodle](https://github.com/nightcoding-ai/Azakana/wiki/Conclusion-personnelle)
