@@ -68,6 +68,8 @@ Afin de travailler avec des équipes, il faut implémenter des models dans Djang
 - une table équipe avec un nom unique et pouvant accueillir un nombre indéfini de joueurs
 - une table membres liant les utilisateurs et les équipes (attention : un joueur ne peut être membre que d'UNE seule équipe).
 
+![Diagramme base de données](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Diagramme%20DB%20Azakana.png)
+
 ## User story 4.1 : pouvoir créer une équipe
 ### Estimation de temps : 3 jours
 ### Description
