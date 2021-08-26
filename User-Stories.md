@@ -59,31 +59,35 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 ## _User Story 4 : création d'équipe_
 
 <details>
+## User story 4.0 : pré-requis
+### Estimation de temps : 3 jours
+### Description
+Afin de travailler avec des équipes, il faut implémenter des models dans Django. Il faut :
+- une table utilisateur (existante)
+- une table équipe avec un nom unique et pouvant accueillir un nombre indéfini de joueurs
+- une table membres liant les utilisateurs et les équipes (attention : un joueur ne peut être membre que d'UNE seule équipe).
 
 ## User story 4.1 : pouvoir créer une équipe
 ### Estimation de temps : 3 jours
 ### Description
-En tant que client connecté, je souhaite pouvoir accéder à l'option "team management", qui m'offre l'opportunité de créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
+En tant que client connecté, je souhaite pouvoir créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
 ### Scenario
-Dans le cas d'un client connecté, créé le nom de l'équipe ainsi qu'un icône pour celle-ci. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". Une barre de recherche apparaît, il pourra  rechercher l'utilisateur qu'il veut rajouter dans son équipe. Si cet utilisateur n'existe pas, rien ne s'affiche tant que le nom entré n'est pas le nom d'un utilisateur existant. L'équipe est alors validée quand les 4 invités ont rejoint ladite équipe.  
+Dans le cas d'un client connecté, je souhaite créer le nom de l'équipe. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". Une équipe peut exister dès lors qu'elle contient au moins une personne.
 Dans le cas d'un client non-connecté, il aura besoin de passer par l'étape de connexion/inscription. Ensuite il pourra accéder à l'onglet de création d'équipe.  
-Dans le cas d'un joueur invité, celui-ci recevra une notification lors de la connexion sur le site afin de lui indiquer qu'il peut rejoindre une équipe.
-![team](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US4_creation_equipe.png)  
 
 ### Tâches 
+- La page équipe doit s'afficher dynamiquement en fonction d'un état connecté/non connecté et membre/non membre d'une équipe.
 - Le client doit savoir créer un nom d'équipe via un champ texte.
 - Si le nom de son équipe est déjà utilisé il faudra afficher un message d'erreur "Name already used".
-- Une fois que l'équipe est crée il pourra ajouter des utilisateurs via une barre de recherche, ce sont les pseudos dans le jeu qui seront la lien pour ajouter un joueur. C'est le même fonctionnement que la recherche de profil de la US1.
+- Une fois que l'équipe est créée il pourra ajouter des utilisateurs via une barre de recherche, sur base de leur username sur le site.
 - En cas d'utilisateur introuvable, aucun message d'erreur s'affiche, il faut simplement que l'utilisateur entre un pseudo existant.
-- Si un utilisateur est invité dans une équipe il devra créer un compte lié à son compte league of legends, il recevra une notification qu'il est invité.
-- Le créateur de l'équipe aura la possibilité d'ajouter une image.
 
 ### Où puis-je créer mon équipe?
-Le mode création d'équipe sera disponible via le nom "Equipe" dans la barre de menu de la page, l'utilisateur sera redirigé vers une page avec les différentes fonctionnalités cités dans la section tâchés.  
+Le mode création d'équipe sera disponible via le nom "Equipe" dans la barre de menu de la page, l'utilisateur sera redirigé vers une page avec les différentes fonctionnalités cités dans la section tâchés sur base de son état react.  
 
 ### Arborescence de fichier
-Cette partie sera faite dans un fichier equipe.js, on doit utiliser du react pour la mise en forme ainsi que du css. Cela se trouvera dans le dossier "Azakana/gui/src/components/pages".  
+Cette partie sera réalisée dans un dossier "Team", il faudra utiliser react pour la mise en forme ainsi que du css. Cela se trouvera dans le dossier ```Azakana/frontend/src/components/Team```.
 
 ### Critères d'acceptation
 - La totalité des fonctionnalités citées doivent être fonctionnel entièrement.
