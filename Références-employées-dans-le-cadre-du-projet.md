@@ -1,6 +1,7 @@
 ## Christopher Fauconnier
 ### Vidéos YouTube
-https://www.youtube.com/playlist?list=PLaAW9Pm6DcD7mMHJ0rKfqqklwgeBi8BOc (playliste)  
+- https://www.youtube.com/playlist?list=PLaAW9Pm6DcD7mMHJ0rKfqqklwgeBi8BOc (playliste)  
+- Excellent tutoriel pour servir son projet Django sur vps : https://youtu.be/YnrgBeIRtvo
 
 ### Liens internet
 - https://github.com/briancodex/react-navbar-dropdown 
@@ -8,9 +9,14 @@ https://www.youtube.com/playlist?list=PLaAW9Pm6DcD7mMHJ0rKfqqklwgeBi8BOc (playli
 - https://farhanghazi17.medium.com/configuring-react-router-with-django-urls-ba3d918e8c10
 - https://blog.usejournal.com/serving-react-and-django-together-2089645046e4
 - https://www.techiediaries.com/create-react-app-django/
-- https://dev.to/mdrhmn/deploying-react-django-app-using-heroku-2gfa
 - https://simpleisbetterthancomplex.com/tutorial/2016/07/22/how-to-extend-django-user-model.html#onetoone
--https://developer.riotgames.com/docs/portal
+- https://stackoverflow.com/questions/14951356/django-testing-if-the-page-has-redirected-to-the-desired-url
+
+### Documentation officielle
+- https://developer.riotgames.com/docs/portal
+- https://docs.djangoproject.com/fr/3.2/topics/testing/tools/
+- https://docs.djangoproject.com/fr/3.2/topics/db/models/
+- https://docs.djangoproject.com/fr/3.2/topics/db/examples/many_to_many/
 
 ## Simon Kinet
 
