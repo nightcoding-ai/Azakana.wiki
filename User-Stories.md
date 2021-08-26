@@ -75,6 +75,9 @@ Afin de travailler avec des équipes, il faut implémenter des models dans Djang
 ### Description
 En tant que client connecté, je souhaite pouvoir créer ma propre équipe avec d'autres utilisateurs inscrits. Je souhaite pouvoir donner un nom personnalisé pour mon équipe ainsi qu'un icône d'avatar pour celle-ci.
 
+![création équipe](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US4_creation_equipe_v2.png)
+
+
 ### Scenario
 Dans le cas d'un client connecté, je souhaite créer le nom de l'équipe. Si le nom se trouve déjà dans la base de données, un message affiche "Name already used". Une équipe peut exister dès lors qu'elle contient au moins une personne.
 Dans le cas d'un client non-connecté, il aura besoin de passer par l'étape de connexion/inscription. Ensuite il pourra accéder à l'onglet de création d'équipe.  
@@ -98,29 +101,40 @@ Cette partie sera réalisée dans un dossier "Team", il faudra utiliser react po
 - Le code est bien fait avec les mêmes langages (Django, React).
 
 ## User story 4.2 : rejoindre une équipe (modifié par Simon Périquet le 14/08)
-###Estimation de temps : 3 jours
-###Description
+### Estimation de temps : 3 jours
+### Description
 En tant que joueur connecté je souhaite pouvoir rejoindre une équipe qui existe sur Azakana.
 
-###Scénario
+![rejoindre équipe](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/rejoindre une equipe.png)
+
+### Scénario
 L'utilisateur connecté se dirige sur l'onglet "Equipe", de là il peut cliquer sur le bouton rejoindre une équipe. La liste des équipes s'afficher, l'utilisateur peut alors cliquer sur celle qui désire rejoindre.
 
-###Tâches 
--L'utilisateur ne doit pas pouvoir rejoindre une équipe qui est déjà pleine.
--Si l'utilisateur rejoint une équipe déjà pleine, un message d'erreur s'affiche.
 
-
-
-## User story 4.3 : ajouter des membres tant que chef d'équipe (modifié par Simon Périquet le 14/08)
+## User story 4.3 : ajouter membre (modifié par Simon Périquet le 14/08)
 ###Estimation de temps : 1 jour
 ###Description
 En tant que chef de ma propre équipe je souhaite rajouter des membres dans mon équipe.
 
-###Scénario
-L'utilisateur connecté se rend dans l'onglet équipe où il peut modifier son équipe, de là selon la place disponible dans son équipe, il peut rajouter des joueurs dans celle-ci.
+### Scénario
+L'utilisateur connecté se rend dans l'onglet équipe où il peut modifier son équipe, il peut rajouter des joueurs dans celle-ci.
 
-###Tâches 
--L'utilisateur ne peut pas rajouter plus de 4 joueurs.
+![ajouter joueur ](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US4_retirer_ajouter_joueur.png)
+
+### Tâches 
+-Le joueur recherché doit exister dans la base de donnée d'Azakana.
+
+## User story 4.4 : retirer membre (modifié par Simon Périquet le 14/08)
+### Estimation de temps : 1 jour
+### Description
+En tant que chef de ma propre équipe je souhaite rajouter des membres dans mon équipe.
+
+### Scénario
+L'utilisateur connecté se rend dans l'onglet équipe où il peut modifier son équipe, de là il peut retirer un joueur en le recherchant par son pseudonyme
+
+![retirer joueur ](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Maquettes_Projet-US4_retirer_ajouter_joueur.png)
+
+### Tâches 
 -Le joueur recherché doit exister dans la base de donnée d'Azakana.
 
 
