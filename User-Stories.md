@@ -59,9 +59,10 @@ Si le client se trompe dans son compte ou son mot de passe(sans préciser lequel
 ## _User Story 4 : création d'équipe_
 
 <details>
-## User story 4.0 : pré-requis
-### Estimation de temps : 3 jours
-### Description
+
+## User story 4.0 : pré-requis  
+### Estimation de temps : 2 jours  
+### Description  
 Afin de travailler avec des équipes, il faut implémenter des models dans Django. Il faut :
 - une table utilisateur (existante)
 - une table équipe avec un nom unique et pouvant accueillir un nombre indéfini de joueurs
