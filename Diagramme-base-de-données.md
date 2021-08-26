@@ -1,1 +1,1 @@
-![Diagramme base de données](https://github.com/nightcoding-ai/Azakana/blob/bb03c59ca2a4998244d1c5e9c3e5a5eaef6151e1/wiki_IMG/Diagramme%20DB%20Azakana.pdf)
+![Diagramme base de données](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/Diagramme%20DB%20Azakana.png)
