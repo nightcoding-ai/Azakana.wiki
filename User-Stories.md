@@ -100,7 +100,7 @@ Cette partie sera réalisée dans un dossier "Team", il faudra utiliser react po
 - La partie visuelle doit respecter les codes couleurs de la page Home.
 - Le code est bien fait avec les mêmes langages (Django, React).
 
-## User story 4.2 : rejoindre une équipe (modifié par Simon Périquet le 14/08)
+## User story 4.2 : rejoindre une équipe 
 ### Estimation de temps : 3 jours
 ### Description
 En tant que joueur connecté je souhaite pouvoir rejoindre une équipe qui existe sur Azakana.
@@ -111,7 +111,7 @@ En tant que joueur connecté je souhaite pouvoir rejoindre une équipe qui exist
 L'utilisateur connecté se dirige sur l'onglet "Equipe", de là il peut cliquer sur le bouton rejoindre une équipe. La liste des équipes s'afficher, l'utilisateur peut alors cliquer sur celle qui désire rejoindre.
 
 
-## User story 4.3 : ajouter membre (modifié par Simon Périquet le 14/08)
+## User story 4.3 : ajouter membre 
 ###Estimation de temps : 1 jour
 ###Description
 En tant que chef de ma propre équipe je souhaite rajouter des membres dans mon équipe.
@@ -124,7 +124,7 @@ L'utilisateur connecté se rend dans l'onglet équipe où il peut modifier son �
 ### Tâches 
 -Le joueur recherché doit exister dans la base de donnée d'Azakana.
 
-## User story 4.4 : retirer membre (modifié par Simon Périquet le 14/08)
+## User story 4.4 : retirer membre 
 ### Estimation de temps : 1 jour
 ### Description
 En tant que chef de ma propre équipe je souhaite rajouter des membres dans mon équipe.
@@ -255,3 +255,38 @@ Je suis sur la page du champion, en cliquant sur un bouton afficher à l'écran 
 <details>
 
 ## user Story 10.1 : Mentions légales
+
+### Description 
+En tant qu'utilisateur inscirt ou non-inscrit, je souhaite pouvoir  avoir à accès aux mentions légales du site Azakana.
+
+### Scenario
+Sur Azakana, l'utilisateur  fait dérouler la page vers le bas avec la souris pour avoir accès au footer et clique sur le lien "mentions légales".
+Il est redirigé vers la page Azakana.fr/mentions. Où se trouvent les informations correspondantes.
+
+## User Story 10.2 : Contact
+
+### Description
+En tant qu'utilisateur inscirt ou non-inscrit, je souhaite pouvoir avoir contacter les responsables du site Azakana.
+
+### Scenario
+Sur Azakana, l'utilisateur  fait dérouler la page vers le bas avec la souris pour avoir accès au footer et clique sur le lien "nous contacter".
+il est redirigé vers la page Azakana.fr/contact. Il met dans le formulaire son nom, email et message qu'il souhaite envoyer. Il appuie sur le bouton d'envoi par la suite.
+
+## User story 10.3: GRPD
+
+### Description
+En tant qu'utilisateur inscirt ou non-inscrit, je souhaite pouvoir avoir accès aux informations relatives à la protection des données.
+
+### Scenario
+Sur Azakana, l'utilisateur  fait dérouler la page vers le bas avec la souris pour avoir accès au footer et clique sur le lien "protection des données".
+il est redirigé vers la page du wiki du projet concernant la protection des données.
+
+## User Story 10.4: Discord des développeurs
+
+### Description
+En tant qu'utilisateur inscirt ou non-inscrit, je souhaite pouvoir avoir accès au Discord des développeurs.
+
+### Description
+Sur Azakana, l'utilisateur  fait dérouler la page vers le bas avec la souris pour avoir accès au footer et clique sur le lien "Discord des développeurs".
+Il est redirigé vers un lien direct d'invitation du serveur Discord en question.
+
