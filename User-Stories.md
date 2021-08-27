@@ -254,7 +254,7 @@ Je suis sur la page du champion, en cliquant sur un bouton afficher à l'écran 
 ##  _User Story 10 : Informations footer_
 <details>
 
-## user Story 10.1 : Mentions légales
+## User Story 10.1 : Mentions légales
 
 ### Description 
 En tant qu'utilisateur inscirt ou non-inscrit, je souhaite pouvoir  avoir à accès aux mentions légales du site Azakana.
