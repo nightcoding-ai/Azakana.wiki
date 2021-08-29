@@ -38,7 +38,7 @@ Seul le code présent à l'intérieur de chacun d'entre eux a été modifié, le
 <details>
 
 ![Arborescence src](https://github.com/nightcoding-ai/Azakana/blob/main/wiki_IMG/arborescence_img/frontend_details.png)  
-Chaque composant possède un dossier qui lui est propre excepté. Ce dossier contient au minimum :  
+Chaque composant possède un dossier qui lui est propre. Ce dossier contient au minimum :  
 - un fichier javascript : il s'agit de la classe du composant avec ses fonctions et son code jsx
 - un fichier css lié au fichier javascript
 
